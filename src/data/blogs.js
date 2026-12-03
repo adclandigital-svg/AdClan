@@ -103,4 +103,12 @@ export const blogs = [
     video: "/home/creatives/Untitled design.mp4",
     content: "What Delhi businesses actually pay for SEO in 2026. Get transparent pricing bands, what factors change costs, and how to evaluate quotes.",
   },
+  {
+    id: 13,
+    slug: "why-your-website-isnt-ranking",
+    title: "Why Your Website Isn't Ranking on Google (And How to Fix It)",
+    date: "December 2026",
+    video: "/home/creatives/Untitled design.mp4",
+    content: "Discover the real reasons your keywords aren't ranking on Google and actionable steps to improve your search visibility today.",
+  },
 ];

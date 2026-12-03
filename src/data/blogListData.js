@@ -1,5 +1,16 @@
 export const blogListData = [
   {
+    id: 25,
+    title: "Why Your Website Isn't Ranking on Google (And How to Fix It)",
+    category: "Blog",
+    desc: "Discover the real reasons your keywords aren't ranking on Google and actionable steps to improve your search visibility today.",
+    author: "Adclan Media",
+    date: "December 2026",
+    readTime: "5 min read",
+    img: "/blog/why-your-website-isnt-ranking.webp",
+    link: "/blogs/why-your-website-isnt-ranking",
+  },
+  {
     id: 24,
     title: "SEO Cost in Delhi: 2026 Pricing Guide (Real Numbers)",
     category: "Blog",
