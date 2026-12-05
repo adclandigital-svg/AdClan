@@ -10,6 +10,7 @@ import HomeBlogSectionV3 from "@/components/home-v3/HomeBlogSectionV3";
 import HomeV3Footer from "@/components/home-v3/HomeV3Footer";
 import HomeV3Navbar from "@/components/home-v3/HomeV3Navbar";
 import OurCraftMarqueeSectionV3 from "@/components/home-v3/OurCraftMarqueeSectionV3";
+import TestimonialsSectionV3 from "@/components/home-v3/TestimonialsSectionV3";
 // Preserved sections for dedicated sub-routes:
 // import BrandsSectionV3 from "@/components/home-v3/BrandsSectionV3";
 // import ExpertiseSectionV3 from "@/components/home-v3/ExpertiseSectionV3";
@@ -79,7 +80,10 @@ export default function HomeV3Page() {
       {/* 3. Case Studies — Proven Impact & Benchmark Deployments */}
       <CaseStudiesSectionV3 />
 
-      {/* 4. Articles ("Stories Behind the Strategy" — Unchanged content & design) */}
+      {/* 4. Client Testimonials */}
+      <TestimonialsSectionV3 />
+
+      {/* 5. Articles ("Stories Behind the Strategy" — Unchanged content & design) */}
       <HomeBlogSectionV3 />
 
       {/* =========================================================================
