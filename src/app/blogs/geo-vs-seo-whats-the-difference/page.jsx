@@ -136,54 +136,97 @@ export default function GeoVsSeoPage() {
           changes everything about how you approach content creation.
         </p>
         <p>
-          <strong>Traditional SEO focuses on:</strong> - Keyword research and
-          strategic placement in titles, headers, and first paragraphs -
-          Backlink building through guest posting, HARO, and digital PR -
-          Technical optimizations like canonical tags, redirects, and site
-          architecture - Meta tags and structured data (Schema markup for
-          products, articles, FAQs) - Mobile responsiveness and Core Web Vitals
-          scores
+          <strong>Traditional SEO focuses on:</strong>
         </p>
+        <ul>
+          <li>
+            Keyword research and strategic placement in titles, headers, and
+            first paragraphs
+          </li>
+          <li>
+            Backlink building through guest posting, HARO, and digital PR
+          </li>
+          <li>
+            Technical optimizations like canonical tags, redirects, and site
+            architecture
+          </li>
+          <li>
+            Meta tags and structured data (Schema markup for products, articles,
+            FAQs)
+          </li>
+          <li>Mobile responsiveness and Core Web Vitals scores</li>
+        </ul>
         <p>
-          <strong>Modern GEO emphasizes:</strong> - Conversational question
-          answering in a natural, human-like tone - Factual accuracy with inline
-          citations to authoritative sources - Contextual relevance across
-          related topics (AI looks for comprehensive coverage) - Authority
-          signals like author credentials and publication dates - Multi-format
-          content (bulleted lists, comparison tables, step-by-step guides)
+          <strong>Modern GEO emphasizes:</strong>
         </p>
+        <ul>
+          <li>
+            Conversational question answering in a natural, human-like tone
+          </li>
+          <li>Factual accuracy with inline citations to authoritative sources</li>
+          <li>
+            Contextual relevance across related topics (AI looks for
+            comprehensive coverage)
+          </li>
+          <li>
+            Authority signals like author credentials and publication dates
+          </li>
+          <li>
+            Multi-format content (bulleted lists, comparison tables,
+            step-by-step guides)
+          </li>
+        </ul>
         <p>
           We&apos;ve seen cases where pages ranking #1 for competitive terms get
           completely ignored by AI systems. Conversely, some mid-ranking pages
           with excellent factual depth become go-to sources for AI responses.
           For example, a B2B software client&apos;s comparison guide ranking #5
-          outranked the #1 result in AI citations because it included: - Direct
-          feature comparisons in table format - Verified customer testimonials -
-          Quarterly updated pricing data - Screenshots with alt text
-          descriptions
+          outranked the #1 result in AI citations because it included:
         </p>
+        <ul>
+          <li>Direct feature comparisons in table format</li>
+          <li>Verified customer testimonials</li>
+          <li>Quarterly updated pricing data</li>
+          <li>Screenshots with alt text descriptions</li>
+        </ul>
 
         <h2 id="why-you-cant-ignore-either-approach">
           Why You Can&apos;t Ignore Either Approach
         </h2>
         <p>
           Our team&apos;s analysis of 500 client pages revealed an interesting
-          pattern. Pages optimized for both strategies saw: - 23% more organic
-          traffic (average increase from 1,200 to 1,476 monthly visits) - 37%
-          higher engagement rates (time-on-page increased from 2:15 to 3:05
-          minutes) - 15% better conversion rates (lead form submissions rose
-          from 3.2% to 3.7%)
+          pattern. Pages optimized for both strategies saw:
         </p>
+        <ul>
+          <li>
+            23% more organic traffic (average increase from 1,200 to 1,476
+            monthly visits)
+          </li>
+          <li>
+            37% higher engagement rates (time-on-page increased from 2:15 to
+            3:05 minutes)
+          </li>
+          <li>
+            15% better conversion rates (lead form submissions rose from 3.2% to
+            3.7%)
+          </li>
+        </ul>
         <p>
           The synergy comes from how people use search today. Many start with an
           AI platform for quick answers, then turn to traditional search for
           deeper research. If your brand appears in both channels, you capture
-          the full customer journey. Consider this typical path: 1. User asks
-          ChatGPT: &quot;What&apos;s the best CRM for small businesses?&quot; 2.
-          Your brand gets mentioned as a top option 3. User searches Google:
-          &quot;[Your Brand] CRM reviews&quot; 4. Your SEO-optimized review page
-          ranks #1 5. Conversion path completes
+          the full customer journey. Consider this typical path:
         </p>
+        <ol>
+          <li>
+            User asks ChatGPT: &quot;What&apos;s the best CRM for small
+            businesses?&quot;
+          </li>
+          <li>Your brand gets mentioned as a top option</li>
+          <li>User searches Google: &quot;[Your Brand] CRM reviews&quot;</li>
+          <li>Your SEO-optimized review page ranks #1</li>
+          <li>Conversion path completes</li>
+        </ol>
         <p>
           One of our e-commerce clients implemented this dual approach last
           year. They redesigned their product pages to include both SEO elements
@@ -293,39 +336,64 @@ export default function GeoVsSeoPage() {
           prioritizes credibility and verifiability.
         </p>
         <p>
-          <strong>SEO Technical Needs:</strong> - Fast page load speeds (under
-          2.5 seconds) - Mobile optimization with responsive design - Secure
-          HTTPS with SSL certificates - Proper URL structures
-          (example.com/category/keyword) - XML sitemaps updated weekly - Image
-          compression (WebP format preferred) - Lazy loading for media elements
+          <strong>SEO Technical Needs:</strong>
         </p>
+        <ul>
+          <li>Fast page load speeds (under 2.5 seconds)</li>
+          <li>Mobile optimization with responsive design</li>
+          <li>Secure HTTPS with SSL certificates</li>
+          <li>Proper URL structures (example.com/category/keyword)</li>
+          <li>XML sitemaps updated weekly</li>
+          <li>Image compression (WebP format preferred)</li>
+          <li>Lazy loading for media elements</li>
+        </ul>
         <p>
-          <strong>GEO Technical Factors:</strong> - Clear content authorship
-          with bylines linking to expert profiles - Verifiable expertise signals
-          like author certifications - Structured data for facts
-          (Schema.org/Claim markup) - Citation formatting with consistent
-          publisher names - Update frequency indicators (visible &quot;Last
-          Updated&quot; dates) - Knowledge Graph alignment (company info matching
-          Google&apos;s database) - Fact-checking plugins for WordPress users
+          <strong>GEO Technical Factors:</strong>
         </p>
+        <ul>
+          <li>Clear content authorship with bylines linking to expert profiles</li>
+          <li>Verifiable expertise signals like author certifications</li>
+          <li>Structured data for facts (Schema.org/Claim markup)</li>
+          <li>Citation formatting with consistent publisher names</li>
+          <li>
+            Update frequency indicators (visible &quot;Last Updated&quot; dates)
+          </li>
+          <li>
+            Knowledge Graph alignment (company info matching Google&apos;s
+            database)
+          </li>
+          <li>Fact-checking plugins for WordPress users</li>
+        </ul>
         <p>
           We recently helped a financial services client overhaul their
           technical infrastructure to support both strategies. The project
           included:
         </p>
         <ol>
-          <li>Author bios with:</li>
-          <li>Professional certifications</li>
-          <li>Years of experience</li>
-          <li>Links to published works</li>
-          <li>Fact-checking footnotes using:</li>
-          <li>Academic research papers</li>
-          <li>Government financial reports</li>
-          <li>Industry whitepapers</li>
-          <li>Automated content updates:</li>
-          <li>Monthly review reminders</li>
-          <li>Version history tracking</li>
-          <li>Change-log documentation</li>
+          <li>
+            Author bios with:
+            <ul>
+              <li>Professional certifications</li>
+              <li>Years of experience</li>
+              <li>Links to published works</li>
+            </ul>
+          </li>
+          <li>
+            Fact-checking footnotes using:
+            <ul>
+              <li>Academic research papers</li>
+              <li>Government financial reports</li>
+              <li>Industry whitepapers</li>
+            </ul>
+          </li>
+          <li>
+            Automated content updates:
+            <ul>
+              <li>Monthly review reminders</li>
+              <li>Version history tracking</li>
+              <li>Change-log documentation</li>
+            </ul>
+          </li>
         </ol>
         <p>
           Their AI citation rate tripled in four months, with Bard and ChatGPT
@@ -340,37 +408,76 @@ export default function GeoVsSeoPage() {
           performance. We recommend implementing these tracking methods:
         </p>
         <p>
-          <strong>Key GEO Metrics to Track:</strong> - AI platform citation rate
-          (percentage of queries where you&apos;re referenced) - Brand mentions
-          in generated answers (tracked via AI monitoring tools) -
-          Click-throughs from AI responses (using UTM parameters) - Answer
-          accuracy for your content (how often AI summarizes correctly) - Source
-          attribution frequency (are you the primary or secondary source?)
+          <strong>Key GEO Metrics to Track:</strong>
         </p>
+        <ul>
+          <li>
+            AI platform citation rate (percentage of queries where you&apos;re
+            referenced)
+          </li>
+          <li>
+            Brand mentions in generated answers (tracked via AI monitoring
+            tools)
+          </li>
+          <li>Click-throughs from AI responses (using UTM parameters)</li>
+          <li>
+            Answer accuracy for your content (how often AI summarizes
+            correctly)
+          </li>
+          <li>
+            Source attribution frequency (are you the primary or secondary
+            source?)
+          </li>
+        </ul>
         <p>
-          <strong>Setup Guide:</strong> 1. Create a Google Sheet tracking: -
-          Target queries - AI platforms - Citation dates - Answer accuracy 2.
-          Use Screaming Frog to audit: - Author bylines - Last updated dates -
-          Citation formatting 3. Implement tracking with: - Custom GA4 events
-          for AI referrals - Brand monitoring tools like Mention - OpenAI&apos;s
-          API for citation checks
+          <strong>Setup Guide:</strong>
         </p>
+        <ol>
+          <li>
+            Create a Google Sheet tracking:
+            <ul>
+              <li>Target queries</li>
+              <li>AI platforms</li>
+              <li>Citation dates</li>
+              <li>Answer accuracy</li>
+            </ul>
+          </li>
+          <li>
+            Use Screaming Frog to audit:
+            <ul>
+              <li>Author bylines</li>
+              <li>Last updated dates</li>
+              <li>Citation formatting</li>
+            </ul>
+          </li>
+          <li>
+            Implement tracking with:
+            <ul>
+              <li>Custom GA4 events for AI referrals</li>
+              <li>Brand monitoring tools like Mention</li>
+              <li>OpenAI&apos;s API for citation checks</li>
+            </ul>
+          </li>
+        </ol>
         <p>
           Our agency developed a custom dashboard that combines Google Search
           Console data with AI monitoring tools. This gives clients a complete
           picture of their search visibility across all platforms. The
-          dashboard tracks: - Traditional SEO metrics (positions, impressions,
-          CTR) - GEO performance (citations, answer positions, source links) -
-          Competitive analysis (competitor AI visibility) - Content gaps
-          (queries where no content ranks in either channel)
+          dashboard tracks:
         </p>
+        <ul>
+          <li>Traditional SEO metrics (positions, impressions, CTR)</li>
+          <li>GEO performance (citations, answer positions, source links)</li>
+          <li>Competitive analysis (competitor AI visibility)</li>
+          <li>Content gaps (queries where no content ranks in either channel)</li>
+        </ul>
 
         <h2 id="budget-allocation-insights">Budget Allocation Insights</h2>
         <p>
           Based on our client results across 37 industries, we recommend this
           budget split for most businesses:
         </p>
-        <table>
+        <table className="blog-table">
           <thead>
             <tr>
               <th>Category</th>
@@ -408,25 +515,31 @@ export default function GeoVsSeoPage() {
         <ol>
           <li>
             <strong>E-commerce sites:</strong>
+            <ul>
+              <li>50% SEO (product page optimization)</li>
+              <li>20% GEO (product comparison data)</li>
+              <li>20% Content (buying guides)</li>
+              <li>10% Measurement</li>
+            </ul>
           </li>
-          <li>50% SEO (product page optimization)</li>
-          <li>20% GEO (product comparison data)</li>
-          <li>20% Content (buying guides)</li>
-          <li>10% Measurement</li>
           <li>
             <strong>B2B service providers:</strong>
+            <ul>
+              <li>30% SEO</li>
+              <li>40% GEO (authority building)</li>
+              <li>20% Content (whitepapers)</li>
+              <li>10% Measurement</li>
+            </ul>
           </li>
-          <li>30% SEO</li>
-          <li>40% GEO (authority building)</li>
-          <li>20% Content (whitepapers)</li>
-          <li>10% Measurement</li>
           <li>
             <strong>Local businesses:</strong>
+            <ul>
+              <li>35% SEO (Google Business Profile)</li>
+              <li>35% GEO (local FAQ content)</li>
+              <li>20% Content (service pages)</li>
+              <li>10% Measurement</li>
+            </ul>
           </li>
-          <li>35% SEO (Google Business Profile)</li>
-          <li>35% GEO (local FAQ content)</li>
-          <li>20% Content (service pages)</li>
-          <li>10% Measurement</li>
         </ol>
         <p>
           Our Delhi-based clients typically start with this ratio and adjust
@@ -464,70 +577,89 @@ export default function GeoVsSeoPage() {
         <ol>
           <li>
             <strong>Audit existing content</strong> for GEO potential by:
+            <ul>
+              <li>Identifying high-authority pieces</li>
+              <li>Adding expert bylines</li>
+              <li>Including supporting citations</li>
+            </ul>
           </li>
-          <li>Identifying high-authority pieces</li>
-          <li>Adding expert bylines</li>
-          <li>Including supporting citations</li>
           <li>
             <strong>Train teams</strong> on both optimization styles through:
+            <ul>
+              <li>GEO writing workshops</li>
+              <li>SEO/GEO hybrid briefs</li>
+              <li>Cross-team collaborations</li>
+            </ul>
           </li>
-          <li>GEO writing workshops</li>
-          <li>SEO/GEO hybrid briefs</li>
-          <li>Cross-team collaborations</li>
           <li>
             <strong>Develop measurement systems</strong> that track:
+            <ul>
+              <li>Traditional search visibility</li>
+              <li>AI platform presence</li>
+              <li>Conversion paths across both</li>
+            </ul>
           </li>
-          <li>Traditional search visibility</li>
-          <li>AI platform presence</li>
-          <li>Conversion paths across both</li>
           <li>
             <strong>Create blended content</strong> that serves both human and
             AI audiences by:
+            <ul>
+              <li>Maintaining SEO structure</li>
+              <li>Adding GEO-friendly Q&amp;A</li>
+              <li>Updating quarterly</li>
+            </ul>
           </li>
-          <li>Maintaining SEO structure</li>
-          <li>Adding GEO-friendly Q&amp;A</li>
-          <li>Updating quarterly</li>
           <li>
             <strong>Stay flexible</strong> by:
+            <ul>
+              <li>Testing new AI platforms</li>
+              <li>Adjusting strategies monthly</li>
+              <li>Reallocating budget quarterly</li>
+            </ul>
           </li>
-          <li>Testing new AI platforms</li>
-          <li>Adjusting strategies monthly</li>
-          <li>Reallocating budget quarterly</li>
         </ol>
 
         <h2 id="faq">FAQ</h2>
 
         <p>
-          <b>Q: Is GEO better than SEO?</b> A: Neither is inherently better -
-          they serve different purposes. SEO drives direct website traffic
-          through search rankings, while GEO builds brand visibility when AI
-          platforms answer user questions. The most effective strategies
-          incorporate both, similar to how you&apos;d combine SEO and social
-          media marketing.
+          <b>Q: Is GEO better than SEO?</b>
+        </p>
+        <p>
+          A: Neither is inherently better - they serve different purposes. SEO
+          drives direct website traffic through search rankings, while GEO
+          builds brand visibility when AI platforms answer user questions. The
+          most effective strategies incorporate both, similar to how you&apos;d
+          combine SEO and social media marketing.
         </p>
 
         <p>
-          <b>Q: What are the four types of SEO?</b> A: The main types are
-          technical SEO (site infrastructure improvements), on-page SEO (content
-          optimization), off-page SEO (backlinks and digital PR), and local SEO
-          (Google Business Profile optimization). GEO represents a new, fifth
-          dimension focused on optimizing for AI-generated answers and knowledge
-          panels.
+          <b>Q: What are the four types of SEO?</b>
+        </p>
+        <p>
+          A: The main types are technical SEO (site infrastructure
+          improvements), on-page SEO (content optimization), off-page SEO
+          (backlinks and digital PR), and local SEO (Google Business Profile
+          optimization). GEO represents a new, fifth dimension focused on
+          optimizing for AI-generated answers and knowledge panels.
         </p>
 
         <p>
-          <b>Q: Is Google Ads considered SEO?</b> A: No, Google Ads is paid
-          search advertising (PPC), which operates separately from organic SEO
-          efforts. However, well-optimized landing pages for ads can benefit
-          from both SEO principles (fast loading, clear CTAs) and GEO elements
-          (authoritative answers to common questions).
+          <b>Q: Is Google Ads considered SEO?</b>
+        </p>
+        <p>
+          A: No, Google Ads is paid search advertising (PPC), which operates
+          separately from organic SEO efforts. However, well-optimized landing
+          pages for ads can benefit from both SEO principles (fast loading,
+          clear CTAs) and GEO elements (authoritative answers to common
+          questions).
         </p>
 
         <p>
-          <b>Q: Will GEO replace SEO?</b> A: Unlikely. While GEO is growing in
-          importance, traditional SEO remains critical for direct website
-          traffic and conversions. The future lies in integrating both
-          strategies, as seen in our{" "}
+          <b>Q: Will GEO replace SEO?</b>
+        </p>
+        <p>
+          A: Unlikely. While GEO is growing in importance, traditional SEO
+          remains critical for direct website traffic and conversions. The
+          future lies in integrating both strategies, as seen in our{" "}
           <Link href="/blogs/integrated-marketing-agency-in-delhi-why-unified-strategies-win">
             integrated marketing approach
           </Link>

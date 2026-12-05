@@ -256,7 +256,7 @@ export default function HowToReduceCplGoogleAdsPage() {
           Automated bidding isn&apos;t one-size-fits-all. Here&apos;s
           what&apos;s working in Q4 2026 with implementation notes:
         </p>
-        <table>
+        <table className="blog-table">
           <thead>
             <tr>
               <th>Strategy</th>

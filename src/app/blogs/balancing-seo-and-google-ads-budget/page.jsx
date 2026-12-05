@@ -220,7 +220,7 @@ export default function BalancingSeoAndGoogleAdsBudgetPage() {
         <p>
           <strong>Dividing keyword strategy:</strong>
         </p>
-        <table>
+        <table className="blog-table">
           <thead>
             <tr>
               <th>Intent Type</th>
