@@ -16,7 +16,7 @@ const CASE_STUDIES = [
     filterCat: "HIGH JEWELLERY",
     metric: "3.8x ROAS",
     tag: "National Video Campaign",
-    image: "/case-studies/Right Gold.webp",
+    image: "/case-studies/front/right-gold-n.webp",
     link: "/case-studies/right-gold-case-study",
     excerpt:
       "Crafted royal bridal campaign films and multi-city digital storytelling driving massive footfall and sales conversion.",
@@ -30,7 +30,7 @@ const CASE_STUDIES = [
     filterCat: "REAL ESTATE",
     metric: "450K+ Footfall",
     tag: "Experiential & 3D Visuals",
-    image: "/case-studies/galaxy-case-study.webp",
+    image: "/case-studies/front/galaxy-n.webp",
     link: "/case-studies/galaxy-sawasdee-heights-case-study",
     excerpt:
       "Targeted high-net-worth property buyers through cinematic architectural unveilings, interactive digital touchpoints, and premium experiential events.",
@@ -44,7 +44,7 @@ const CASE_STUDIES = [
     filterCat: "FMCG PACKAGING",
     metric: "32% Market Expansion",
     tag: "Packaging Architecture & TVC",
-    image: "/case-studies/vikram-mills.webp",
+    image: "/case-studies/front/vikram-mills-n.webp",
     link: "/case-studies/vikram-mills-case-study",
     excerpt:
       "Re-engineered household staple packaging with modern nutritional clarity, accompanied by high-impact commercials establishing market leadership.",
@@ -58,7 +58,7 @@ const CASE_STUDIES = [
     filterCat: "REAL ESTATE",
     metric: "100% Sold Out",
     tag: "Integrated Launch Masterclass",
-    image: "/case-studies/artboard-4.webp",
+    image: "/case-studies/front/ace-n.webp",
     link: "/case-studies/adclan-media-triumph-ace-hanei",
     excerpt:
       "Delivered an omnichannel marketing masterclass combining celebrity handling, CGI walkthroughs, and high-frequency targeted digital media.",
@@ -71,7 +71,7 @@ const CASE_STUDIES = [
     filterCat: "CELEBRITY PR",
     metric: "1 Lakh+ Customers",
     tag: "Celebrity Endorsement",
-    image: "/case-studies/artboard-2.webp",
+    image: "/case-studies/front/kidsmate-n.webp",
     link: "/case-studies/adclan-onboard-shweta-tiwari",
     excerpt:
       "Onboarded celebrated actress Shweta Tiwari for an emotional prime-time TV commercial capturing commanding market share.",
@@ -195,7 +195,7 @@ export default function CaseStudiesSectionV3() {
             ===================================================================== */}
         <div className="row g-4 v3-cs-grid">
           {filteredStudies.map((study) => (
-            <div key={study.id} className="col-12 col-md-6 col-lg-3 d-flex">
+            <div key={study.id} className="col-12 col-md-6 col-lg-3">
               <Link href={study.link} className="v3-cs-card w-100">
                 {/* Media Image Frame */}
                 <div className="v3-cs-media">
