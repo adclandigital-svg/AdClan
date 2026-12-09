@@ -1,0 +1,145 @@
+"use client";
+
+import { BarChart3, Clock, Sparkles, Users } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { useRef, useState } from "react";
+import { Autoplay, Pagination } from "swiper/modules";
+import { Swiper, SwiperSlide } from "swiper/react";
+import "./reels-page.css";
+
+import "swiper/css";
+import "swiper/css/pagination";
+
+const showcaseData = [
+  {
+    id: 1,
+    category: "Print & Magazine",
+    type: "image",
+    title: "Astrosage AI Feature & Print Media",
+    client: "Astrosage",
+    platform: "Newspaper & Magazine",
+    duration: "National Print Campaign",
+    src: "/projects/astrosage/astrosage.png",
+  },
+];
+
+export default function AstrosageCreativesPage() {
+  const [activeItem, setActiveItem] = useState(null);
+  const router = useRouter();
+  const swiperRef = useRef(null);
+
+  return (
+    <div className="cr-showcase">
+      <div className="cr-hero">
+        <h1>Astrosage Media</h1>
+
+        <p className="cr-hero-desc">
+          National newspaper and magazine feature creatives crafted for
+          Astrosage, spotlighting Astrosage AI with high-trust editorial
+          positioning.
+        </p>
+
+        <div className="cr-info-bar">
+          <div>
+            <Users size={16} />
+            National Print Reach
+          </div>
+          <div>
+            <BarChart3 size={16} />
+            Newspaper &amp; Magazine
+          </div>
+          <div>
+            <Clock size={16} />
+            Editorial Feature Campaign
+          </div>
+          <div>
+            <Sparkles size={16} />
+            Astrosage AI Spotlight
+          </div>
+        </div>
+
+        <div className="cr-hero-cta">
+          <button type="button" onClick={() => router.push("/contact")}>
+            Start Print &amp; Media Campaign →
+          </button>
+        </div>
+      </div>
+
+      <div className="crs-section">
+        <div className="crs-header">
+          <h2>Print &amp; Feature Showcase</h2>
+          <p>
+            High-impact print and magazine layouts engineered for brand
+            authority and nationwide reader engagement.
+          </p>
+        </div>
+
+        <div
+          className="crs-slider"
+          onMouseEnter={() => swiperRef.current?.autoplay?.stop()}
+          onMouseLeave={() => swiperRef.current?.autoplay?.start()}
+        >
+          <Swiper
+            modules={[Autoplay, Pagination]}
+            onSwiper={(swiper) => {
+              swiperRef.current = swiper;
+            }}
+            autoplay={{ delay: 2500, disableOnInteraction: false }}
+            loop={false}
+            spaceBetween={20}
+            centeredSlides={true}
+            pagination={{ clickable: true }}
+            breakpoints={{
+              0: { slidesPerView: 1.1 },
+              768: { slidesPerView: 1.5 },
+              1024: { slidesPerView: 2 },
+            }}
+          >
+            {showcaseData.map((item) => (
+              <SwiperSlide key={item.id}>
+                <div
+                  className="crs-card"
+                  onClick={() => setActiveItem(item)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") setActiveItem(item);
+                  }}
+                  role="button"
+                  tabIndex={0}
+                >
+                  <img src={item.src} className="crs-media" alt={item.title} />
+                  <div className="crs-overlay">
+                    <h3>{item.title}</h3>
+                    <p>{item.client}</p>
+                  </div>
+                </div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </div>
+
+      {activeItem && (
+        <div
+          className="cr-modal"
+          onClick={() => setActiveItem(null)}
+          onKeyDown={(e) => {
+            if (e.key === "Escape") setActiveItem(null);
+          }}
+          role="dialog"
+          aria-modal="true"
+        >
+          <div
+            className="cr-modal-content"
+            onClick={(e) => e.stopPropagation()}
+            onKeyDown={(e) => e.stopPropagation()}
+          >
+            <img src={activeItem.src} alt={activeItem.title} />
+            <button type="button" onClick={() => setActiveItem(null)}>
+              ✕
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

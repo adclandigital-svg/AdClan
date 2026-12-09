@@ -211,13 +211,18 @@ function ProjectsContent() {
         document.querySelectorAll(".project-card"),
       ).slice(prevCardCountRef.current);
 
-      gsap.from(newCards, {
-        opacity: 0,
-        y: 40,
-        stagger: 0.05,
-        duration: 0.5,
-        ease: "power2.out",
-      });
+      gsap.fromTo(
+        newCards,
+        { opacity: 0, y: 24 },
+        {
+          opacity: 1,
+          y: 0,
+          stagger: 0.04,
+          duration: 0.45,
+          ease: "power2.out",
+          clearProps: "transform,opacity",
+        },
+      );
     }
 
     prevCardCountRef.current = currentCount;

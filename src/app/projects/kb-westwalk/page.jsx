@@ -23,7 +23,7 @@ export default function ProjectPage() {
   return (
     <div className="project-page">
       <div className="project-hero-image">
-        <img src="/projects/kb/banner.png" />
+        <img src="/projects/our-craft/kb-group.webp" alt="KB West Walk" />
       </div>
 
       {/* HERO */}

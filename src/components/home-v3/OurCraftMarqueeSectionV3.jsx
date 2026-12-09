@@ -377,7 +377,7 @@ export default function OurCraftMarqueeSectionV3() {
             <div className="v3-cs-eyebrow-wrap">
               <span className="v3-cs-eyebrow-dash" />
               <span className="v3-cs-eyebrow">
-                Lorem Ipsum
+                Ideas Delivered
               </span>
             </div>
             <h2 className="v3-cs-headline">

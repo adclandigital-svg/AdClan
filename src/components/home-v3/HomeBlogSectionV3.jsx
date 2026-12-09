@@ -6,8 +6,8 @@ import { ArrowUpRight } from "lucide-react";
 import { blogListData as blogs } from "@/data/blogListData";
 
 export default function HomeBlogSectionV3() {
-  // Select 3 flagship editorial dispatches
-  const curatedArticles = blogs.slice(1, 4);
+  // Select 4 flagship editorial dispatches
+  const curatedArticles = blogs.slice(0, 4);
 
   return (
     <section className="v3-journal-section" id="stories">
@@ -30,10 +30,10 @@ export default function HomeBlogSectionV3() {
           </div>
         </div>
 
-        {/* Stately 3-Column Curated Journal Grid via Bootstrap row & col-md-6 col-lg-4 */}
+        {/* Stately 4-Column Curated Journal Grid via Bootstrap row & col-md-6 col-lg-3 */}
         <div className="row g-4 mb-5 v3-journal-three-col-grid">
           {curatedArticles.map((article, idx) => (
-            <div key={article.id} className="col-12 col-md-6 col-lg-4">
+            <div key={article.id} className="col-12 col-md-6 col-lg-3">
               <Link
                 href={article.link}
                 className="v3-journal-card h-100 d-flex flex-column justify-content-between"
@@ -60,8 +60,8 @@ export default function HomeBlogSectionV3() {
                       <span className="v3-journal-read-time">{article.readTime || "5 min read"}</span>
                     </div>
 
-                    <h3 className="v3-journal-card-title">{article.title}</h3>
-                    <p className="v3-journal-card-excerpt">{article.desc}</p>
+                    <h3 className="v3-journal-card-title m-0">{article.title}</h3>
+                    {/* <p className="v3-journal-card-excerpt">{article.desc}</p> */}
                   </div>
                 </div>
 

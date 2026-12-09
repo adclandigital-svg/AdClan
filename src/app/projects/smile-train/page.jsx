@@ -22,7 +22,7 @@ export default function ProjectPage() {
   return (
     <div className="project-page">
       <div className="project-hero-image">
-        <img src="/projects/smile_train/smile train.png" />
+        <img src="/projects/our-craft/smile-train.webp" alt="Smile Train" />
       </div>
 
       {/* HERO */}

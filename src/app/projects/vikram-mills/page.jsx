@@ -58,8 +58,7 @@ export default function ProjectPage() {
   return (
     <div className="project-page">
       <div className="project-hero-image">
-        <img src="/projects/vikram-mills/Vikram mills Banner.png" />
-        {/* <img src="/projects/vikram-mills/1.png" /> */}
+        <img src="/projects/our-craft/vikram-mills.webp" alt="Vikram Mills" />
       </div>
 
       {/* HERO */}

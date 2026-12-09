@@ -28,7 +28,7 @@ export default function ProjectPage() {
   return (
     <div className="project-page">
       <div className="project-hero-image">
-        <img src="/projects/elmasGroup/banner1.png" />
+        <img src="/projects/our-craft/elmas-group.webp" alt="ELMAS Group" />
       </div>
 
       {/* HERO */}

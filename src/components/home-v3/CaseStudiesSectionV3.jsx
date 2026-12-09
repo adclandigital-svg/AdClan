@@ -1,8 +1,7 @@
 "use client";
 
-import { ArrowRight, ArrowUpRight, Sparkles, TrendingUp } from "lucide-react";
+import { ArrowUpRight, Sparkles, TrendingUp } from "lucide-react";
 import Link from "next/link";
-import { useMemo, useState } from "react";
 import "./caseStudiesV3.css";
 
 // Curated Real Case Studies from AdClan Portfolio
@@ -127,24 +126,7 @@ function get15Words(text) {
   return words.slice(0, 15).join(" ");
 }
 
-const FILTER_TABS = [
-  { id: "ALL", label: "All Case Studies" },
-  { id: "HIGH JEWELLERY", label: "High Jewellery" },
-  { id: "REAL ESTATE", label: "Real Estate" },
-  { id: "FMCG PACKAGING", label: "FMCG Packaging" },
-  { id: "CELEBRITY PR", label: "Celebrity PR" },
-  { id: "MEDIA BUYING", label: "Media Buying" },
-  { id: "DIGITAL MARKETING", label: "Digital Marketing" },
-];
-
 export default function CaseStudiesSectionV3() {
-  const [activeTab, setActiveTab] = useState("ALL");
-
-  const filteredStudies = useMemo(() => {
-    if (activeTab === "ALL") return CASE_STUDIES;
-    return CASE_STUDIES.filter((item) => item.filterCat === activeTab);
-  }, [activeTab]);
-
   return (
     <section className="v3-cs-section" id="case-studies">
       <div className="container-fluid v3-section-container px-3 px-md-5 px-xl-5">
@@ -173,28 +155,12 @@ export default function CaseStudiesSectionV3() {
         </div>
 
         {/* =====================================================================
-            2. INTERACTIVE CATEGORY FILTER TABS
-            ===================================================================== */}
-        <div className="v3-cs-filters">
-          {FILTER_TABS.map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              className={`v3-cs-filter-btn ${activeTab === tab.id ? "is-active" : ""}`}
-              onClick={() => setActiveTab(tab.id)}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
-
-        {/* =====================================================================
-            3. CASE STUDIES GRID
+            2. CASE STUDIES GRID
             - Front: Only image with minimal info (Client badge & Metric pill)
             - On Hover: Reveal overlay with Title, 15 words description & Button (like Our Craft)
             ===================================================================== */}
         <div className="row g-4 v3-cs-grid">
-          {filteredStudies.map((study) => (
+          {CASE_STUDIES.map((study) => (
             <div key={study.id} className="col-12 col-md-6 col-lg-3">
               <Link href={study.link} className="v3-cs-card w-100">
                 {/* Media Image Frame */}

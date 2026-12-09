@@ -62,6 +62,66 @@ const reels = [
     result:
       "Achieved maximum frequency-reach with minimal 'listener fatigue,' maintaining high recall for specific year-end clearance offers.",
   },
+  {
+    id: 4,
+    title: "Hyundai ICC T20 – Spot 01",
+    subtitle: "Tournament Broadcast Integration",
+    audio: "/projects/hyundai/radio/icc-t20-spot-1.mp3",
+    description:
+      "A high-energy ICC T20 cricket broadcast radio spot crafted for Hyundai to capture massive live-match listener attention across metro and regional FM stations.",
+    platform: "ICC T20 Radio Broadcast",
+    reach: "Cricket & Auto Enthusiasts",
+    impact: "Peak Match-Day Recall",
+    duration: "ICC T20 Series",
+    client: "Hyundai India",
+    result:
+      "Delivered high-impact brand presence during live T20 match commentary, driving strong showroom and digital search interest.",
+  },
+  {
+    id: 5,
+    title: "Hyundai ICC T20 – Spot 04",
+    subtitle: "Match-Day Momentum Spot",
+    audio: "/projects/hyundai/radio/icc-t20-spot-4.mp3",
+    description:
+      "A dynamic cricket-themed spot built to ride live tournament excitement and keep Hyundai models top-of-mind throughout the T20 season.",
+    platform: "ICC T20 Radio Broadcast",
+    reach: "Pan-India FM Listeners",
+    impact: "High Engagement & Recall",
+    duration: "ICC T20 Series",
+    client: "Hyundai India",
+    result:
+      "Reinforced Hyundai's association with premier sporting moments across high-reach radio networks.",
+  },
+  {
+    id: 6,
+    title: "Hyundai ICC T20 – Ad Break Spot 1",
+    subtitle: "In-Match Commercial Break",
+    audio: "/projects/hyundai/radio/icc-t20-ad-break-1.mp3",
+    description:
+      "A concise ad-break spot engineered specifically for mid-over and innings transitions during live ICC T20 radio coverage.",
+    platform: "Live Match Ad Breaks",
+    reach: "Active Match Listeners",
+    impact: "Zero Drop-Off Retention",
+    duration: "Ad Break Spot",
+    client: "Hyundai India",
+    result:
+      "Captured peak listener focus between overs with crisp sonic branding and clear product messaging.",
+  },
+  {
+    id: 7,
+    title: "Hyundai ICC T20 – Ad Break Spot 2",
+    subtitle: "High-Frequency Innings Stinger",
+    audio: "/projects/hyundai/radio/icc-t20-ad-break-2.mp3",
+    description:
+      "A second high-frequency ad-break variation designed to maintain fresh creative delivery across consecutive match broadcasts.",
+    platform: "Live Match Ad Breaks",
+    reach: "Active Match Listeners",
+    impact: "Sustained Campaign Recall",
+    duration: "Ad Break Spot",
+    client: "Hyundai India",
+    result:
+      "Eliminated ad fatigue across multi-week tournament coverage while maximizing brand frequency.",
+  },
 ];
 
 /* =========================
