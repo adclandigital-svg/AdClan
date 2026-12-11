@@ -84,7 +84,7 @@ export const blogListData = [
     author: "Adclan Media",
     date: "November 2026",
     readTime: "6 min read",
-    img: "/blog/digital-marketing-trends-that-will-shape-business-growth.webp",
+    img: "/blog/digital-marketing-trends.webp",
     link: "/blogs/digital-marketing-trends-that-will-shape-business-growth",
   },
   {

@@ -96,6 +96,17 @@ export default function WhyYourWebsiteIsntRankingPage() {
         </ul>
 
         <h2 id="the-hidden-indexing-problem">The Hidden Indexing Problem</h2>
+        <img
+          src="/blog/why-your-website-isnt-ranking-infographic.webp"
+          alt="Why Is Your Website Not Ranking on Google?"
+          style={{
+            width: "100%",
+            height: "auto",
+            borderRadius: "12px",
+            margin: "24px 0",
+            display: "block",
+          }}
+        />
         <p>
           Google fails to index about 1 in 3 new pages within 30 days.
           We&apos;ve seen clients publish excellent content that never appeared

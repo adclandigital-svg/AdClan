@@ -21,7 +21,7 @@ export const metadata = {
     siteName: "Adclan",
     images: [
       {
-        url: "/blog/digital-marketing-trends-that-will-shape-business-growth.webp",
+        url: "/blog/digital-marketing-trends.webp",
         width: 1200,
         height: 630,
         alt: "Digital Marketing Trends Driving Business Growth in 2026",

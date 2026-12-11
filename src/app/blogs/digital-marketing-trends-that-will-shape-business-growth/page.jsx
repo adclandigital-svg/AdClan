@@ -105,6 +105,17 @@ export default function DigitalMarketingTrends2026Page() {
         <h2 id="the-ai-revolution-in-customer-experiences">
           The AI Revolution in Customer Experiences
         </h2>
+        <img
+          src="/blog/digital-marketing-adclan.webp"
+          alt="Digital Marketing Trends That Will Shape Business Growth"
+          style={{
+            width: "100%",
+            height: "auto",
+            borderRadius: "12px",
+            margin: "24px 0",
+            display: "block",
+          }}
+        />
         <p>
           Artificial intelligence has moved beyond buzzword status into being
           the backbone of modern marketing operations. When we implemented AI
