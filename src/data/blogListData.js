@@ -1,5 +1,16 @@
 export const blogListData = [
   {
+    id: 35,
+    title: "Technical SEO vs On-Page SEO: Key Differences Explained (2027)",
+    category: "Blog",
+    desc: "Understand the crucial differences between technical SEO and on-page SEO with actionable insights for Indian businesses. Learn which to prioritize for better rank",
+    author: "Adclan Media",
+    date: "December 2026",
+    readTime: "7 min read",
+    img: "/blog/technical-seo-vs-on-page-seo.webp",
+    link: "/blogs/technical-seo-vs-on-page-seo-whats-the-difference",
+  },
+  {
     id: 32,
     title: "GEO vs SEO: Key Differences Explained (2026 Guide)",
     category: "Blog",
@@ -63,7 +74,7 @@ export const blogListData = [
     date: "December 2026",
     readTime: "6 min read",
     img: "/blog/balancing-seo-and-google-ads-budget.webp",
-    link: "/blogs/balancing-seo-and-google-ads-budget",
+    link: "/blogs/how-to-balance-seo-and-google-ads-in-your-marketing-budget",
   },
   {
     id: 25,

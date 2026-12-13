@@ -210,7 +210,7 @@ export default function HowLongDoesSeoTake2026Page() {
 
         <p>
           We saw this play out clearly in our{" "}
-          <Link href="/blogs/vikram-mills-case-study">
+          <Link href="/case-studies/vikram-mills-case-study">
             Vikram Mills case study
           </Link>{" "}
           - technical fixes drove 37% more traffic in 8 weeks, while their blog

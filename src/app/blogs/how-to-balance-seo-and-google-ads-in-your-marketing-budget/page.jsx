@@ -412,7 +412,7 @@ export default function BalancingSeoAndGoogleAdsBudgetPage() {
         <h2 id="faq">FAQ</h2>
 
         <p>
-          <b>Q: What is the best budget for Google Ads?</b> A: There&apos;s no
+          <b>Q: What is the best budget for Google Ads?</b> <br />A: There&apos;s no
           universal &quot;best&quot; budget - it depends on your industry,
           goals, and profit margins. Start with what you can afford to lose,
           then scale based on performance. Most small businesses find
@@ -422,7 +422,7 @@ export default function BalancingSeoAndGoogleAdsBudgetPage() {
         </p>
 
         <p>
-          <b>Q: Is Pmax or search better?</b> A: Performance Max works well for
+          <b>Q: Is Pmax or search better?</b> <br />A: Performance Max works well for
           businesses with strong conversion tracking and diverse assets.
           Traditional search campaigns offer more control for targeted keyword
           strategies. We often run both, using PMax for remarketing and search
@@ -431,7 +431,7 @@ export default function BalancingSeoAndGoogleAdsBudgetPage() {
         </p>
 
         <p>
-          <b>Q: Is 14% CTR on Google Ads good?</b> A: 14% CTR is above average
+          <b>Q: Is 14% CTR on Google Ads good?</b> <br />A: 14% CTR is above average
           for most industries. However, quality matters more than quantity. A 7%
           CTR with 5% conversion rate outperforms 14% CTR with 1% conversions
           every time. Benchmark against your industry: - E-commerce: 5-8% CTR
@@ -439,7 +439,7 @@ export default function BalancingSeoAndGoogleAdsBudgetPage() {
         </p>
 
         <p>
-          <b>Q: Are Google Ads still worth it in 2026?</b> A: Absolutely, when
+          <b>Q: Are Google Ads still worth it in 2026?</b> <br />A: Absolutely, when
           used strategically. Despite rising CPCs, Google Ads remain one of the
           most predictable ways to generate qualified traffic. The key is
           integration with other channels - our{" "}

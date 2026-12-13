@@ -399,7 +399,7 @@ export default function HowToBuildDigitalBrandIdentityPage() {
           <Link href="/blogs/top-branding-agency-in-delhi-ncr-for-business-growth">
             top branding agency in
           </Link>{" "}
-          <Link href="/blogs/Digital-Marketing-Agencyin-Delhi-NCR">
+          <Link href="/case-studies/Digital-Marketing-Agencyin-Delhi-NCR">
             Delhi NCR
           </Link>{" "}
           can streamline this process.

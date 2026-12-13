@@ -83,7 +83,7 @@ export default function GenerateQualityLeadsPage() {
           <li>Content that solves specific problems converts 68% better than generic promotional pieces</li>
           <li>Indian businesses see 22% higher response rates with regional language campaigns</li>
           <li>Retargeting website visitors brings in leads at 1/3 the cost of cold prospects</li>
-          <li>Our <Link href="/blogs/right-gold-case-study">case studies</Link> show consistent 5-8x ROI for clients using these methods</li>
+          <li>Our <Link href="/case-studies/right-gold-case-study">case studies</Link> show consistent 5-8x ROI for clients using these methods</li>
         </ul>
 
         <h2 id="foundation">The Foundation: Understanding Your Audience</h2>
@@ -124,7 +124,7 @@ export default function GenerateQualityLeadsPage() {
         <p>One effective approach we've used combines educational webinars with follow-up nurture sequences. A financial services client gained 327 qualified leads from a single session by offering exclusive deal structures for attendees.</p>
 
         <h3>Real-World Example: Right Gold Campaign</h3>
-        <p>For <Link href="/blogs/right-gold-case-study">Right Gold</Link>, we developed a series of short videos explaining gold investment myths. Each ended with a simple quiz to gauge interest level. This approach delivered 214 quality leads in the first month, with 37% converting to customers.</p>
+        <p>For <Link href="/case-studies/right-gold-case-study">Right Gold</Link>, we developed a series of short videos explaining gold investment myths. Each ended with a simple quiz to gauge interest level. This approach delivered 214 quality leads in the first month, with 37% converting to customers.</p>
 
         <p><b>Behind the Scenes:</b> - Videos were kept under 90 seconds for mobile viewers - Quiz questions were designed to qualify leads (e.g., "How much do you currently invest annually?") - Top performers received personal calls within 2 hours of engagement</p>
 

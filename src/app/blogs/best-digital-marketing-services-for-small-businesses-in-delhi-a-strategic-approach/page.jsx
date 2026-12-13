@@ -28,7 +28,7 @@ export default function BestDigitalMarketingServicesPage() {
         </p>
 
         <p>
-          The shift isn't just about cost-efficiency. When we analyzed the <a href="/blogs/vikram-mills-case-study"><b>Vikram Mills case study</b></a>, we found their digital transformation led to:
+          The shift isn't just about cost-efficiency. When we analyzed the <a href="/case-studies/vikram-mills-case-study"><b>Vikram Mills case study</b></a>, we found their digital transformation led to:
         </p>
         <ul>
           <li>68% more walk-in traffic from geo-targeted campaigns</li>
@@ -93,7 +93,7 @@ export default function BestDigitalMarketingServicesPage() {
         <h3>Hyper-Local SEO Strategy</h3>
 
         <p>
-          Most agencies treat Delhi as a single market, but our <a href="/blogs/galaxy-sawasdee-heights-case-study"><b>Galaxy Sawasdee Heights case study</b></a> proves the power of neighborhood-level targeting. We implement:
+          Most agencies treat Delhi as a single market, but our <a href="/case-studies/galaxy-sawasdee-heights-case-study"><b>Galaxy Sawasdee Heights case study</b></a> proves the power of neighborhood-level targeting. We implement:
         </p>
 
         <ol>
@@ -284,7 +284,7 @@ export default function BestDigitalMarketingServicesPage() {
         </h2>
 
         <p>
-          While most agencies focus on vanity metrics, our <a href="/blogs/right-gold-case-study"><b>Right Gold case study</b></a> demonstrates tracking:
+          While most agencies focus on vanity metrics, our <a href="/case-studies/right-gold-case-study"><b>Right Gold case study</b></a> demonstrates tracking:
         </p>
 
         <ol>

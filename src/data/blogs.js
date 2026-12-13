@@ -113,7 +113,7 @@ export const blogs = [
   },
   {
     id: 14,
-    slug: "balancing-seo-and-google-ads-budget",
+    slug: "how-to-balance-seo-and-google-ads-in-your-marketing-budget",
     title: "Balancing SEO & Google Ads Budget: A Data-Driven Approach",
     date: "December 2026",
     video: "/home/creatives/Untitled design.mp4",

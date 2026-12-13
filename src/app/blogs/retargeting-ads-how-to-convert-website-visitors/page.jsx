@@ -87,15 +87,15 @@ export default function RetargetingAdsPage() {
               <a href="#creative-that-converts">Creative That Converts</a>
             </li>
             <li>
-              <a href="#faq">FAQ</a>
-            </li>
-            <li>
               <a href="#advanced-retargeting-strategies">
                 Advanced Retargeting Strategies
               </a>
             </li>
             <li>
               <a href="#measuring-success">Measuring Success</a>
+            </li>
+            <li>
+              <a href="#faq">FAQ</a>
             </li>
           </ul>
         </div>
@@ -129,6 +129,18 @@ export default function RetargetingAdsPage() {
         <h2 id="why-generic-remarketing-fails">
           Why Generic Remarketing Fails
         </h2>
+        <img
+          src="/blog/retargeting-ads-how-to-convert-website-visitors-infographic.webp"
+          alt="Retargeting Ads: How to Convert Website Visitors"
+          style={{
+            width: "100%",
+            maxWidth: "600px",
+            height: "auto",
+            borderRadius: "12px",
+            margin: "24px auto",
+            display: "block",
+          }}
+        />
         <p>
           Most businesses slap a pixel on their site and blast the same ad to
           everyone. That&apos;s like using a bullhorn in a library—annoying and
@@ -251,96 +263,158 @@ export default function RetargetingAdsPage() {
           CPA by $7 for an auto parts seller.
         </p>
 
-        <h2 id="faq">FAQ</h2>
-
-        <p>
-          <b>Q: Is $10 a day enough for Facebook ads?</b> A: Only for
-          micro-local businesses (like a neighborhood bakery). For serious
-          retargeting, budgets should allow for: - 1,000+ impressions/day per ad
-          set - Testing at least 3 audience segments simultaneously - 2-week
-          learning periods without frequent changes
-        </p>
-
-        <p>
-          <b>Q: How to convert website visitors into customers?</b> A: Implement
-          this 4-step sequence: 1. <strong>Identify:</strong> Use Hotjar to see
-          where visitors hesitate 2. <strong>Segment:</strong> Build audiences
-          based on engagement thresholds 3. <strong>Message:</strong> Match ad
-          copy to their specific friction point 4. <strong>Optimize:</strong> A/B
-          test landing pages for each segment
-        </p>
-
-        <p>
-          <b>Q: How to retarget people on Facebook ads?</b> A: Beyond basic
-          pixel setup: 1. Create custom conversions for key micro-actions (e.g.,
-          watching 75% of a video) 2. Use lookalike audiences of your best
-          converters 3. Implement Facebook&apos;s &quot;Engagement Custom
-          Audiences&quot; to retarget people who engaged with your Instagram
-          content
-        </p>
-
-        <p>
-          <b>Q: What are the 7 types of advertisements?</b> A: While all have
-          retargeting applications: 1. <strong>Display ads:</strong> Best for
-          visual products (e.g., fashion) 2. <strong>Search ads:</strong> Ideal
-          for high-intent keywords 3. <strong>Social ads:</strong> Top choice
-          for storytelling 4. <strong>Video ads:</strong> Highest engagement for
-          complex products 5. <strong>Native ads:</strong> Blend in for better
-          CTR 6. <strong>Radio ads:</strong> Effective for local service
-          reminders 7. <strong>Retargeting ads:</strong> The glue connecting all
-          channels
-        </p>
-        <ol>
-          <li>
-            <strong>Retargeting ads:</strong> The glue connecting all channels
-          </li>
-        </ol>
-
         <h2 id="advanced-retargeting-strategies">
           Advanced Retargeting Strategies
         </h2>
         <p>
           To maximize conversions, go beyond basic retargeting with these
-          tactics: 1. <strong>Cross-Channel Retargeting:</strong> Sync ads
-          across Google, Facebook, and email for reinforced messaging. 2.{" "}
-          <strong>Dynamic Product Ads:</strong> Automatically showcase products
-          visitors viewed (e.g., Shopify’s “Abandoned Cart” ads). 3.{" "}
-          <strong>Sequential Retargeting:</strong> Tell a story through ad
-          sequences (e.g., awareness → feature highlights → limited-time offer).
-          4. <strong>Exclusion Audiences:</strong> Suppress ads for recent
-          buyers or high-value converters to avoid ad fatigue.
+          tactics:
         </p>
+        <ol>
+          <li>
+            <strong>Cross-Channel Retargeting:</strong> Sync ads across Google,
+            Facebook, and email for reinforced messaging.
+          </li>
+          <li>
+            <strong>Dynamic Product Ads:</strong> Automatically showcase
+            products visitors viewed (e.g., Shopify’s “Abandoned Cart” ads).
+          </li>
+          <li>
+            <strong>Sequential Retargeting:</strong> Tell a story through ad
+            sequences (e.g., awareness → feature highlights → limited-time
+            offer).
+          </li>
+          <li>
+            <strong>Exclusion Audiences:</strong> Suppress ads for recent
+            buyers or high-value converters to avoid ad fatigue.
+          </li>
+        </ol>
 
         <h2 id="measuring-success">Measuring Success</h2>
+        <p>Track these KPIs to optimize campaigns:</p>
+        <ul>
+          <li>
+            <strong>Click-Through Rate (CTR):</strong> Aim for 0.5–2% (varies by
+            industry).
+          </li>
+          <li>
+            <strong>Conversion Rate:</strong> Benchmark against your industry
+            average.
+          </li>
+          <li>
+            <strong>Cost Per Acquisition (CPA):</strong> Adjust bids if CPA
+            exceeds customer lifetime value.
+          </li>
+          <li>
+            <strong>Frequency Cap:</strong> Limit impressions to 3–5 per
+            user/week to prevent annoyance.
+          </li>
+        </ul>
+
+        <h2 id="faq">FAQ</h2>
+
         <p>
-          Track these KPIs to optimize campaigns: -{" "}
-          <strong>Click-Through Rate (CTR):</strong> Aim for 0.5–2% (varies by
-          industry). - <strong>Conversion Rate:</strong> Benchmark against your
-          industry average. - <strong>Cost Per Acquisition (CPA):</strong>{" "}
-          Adjust bids if CPA exceeds customer lifetime value. -{" "}
-          <strong>Frequency Cap:</strong> Limit impressions to 3–5 per
-          user/week to prevent annoyance.
+          <b>Q: Is $10 a day enough for Facebook ads?</b>
+        </p>
+        <p>
+          A: Only for micro-local businesses (like a neighborhood bakery). For
+          serious retargeting, budgets should allow for:
+        </p>
+        <ul>
+          <li>1,000+ impressions/day per ad set</li>
+          <li>Testing at least 3 audience segments simultaneously</li>
+          <li>2-week learning periods without frequent changes</li>
+        </ul>
+
+        <p>
+          <b>Q: How to convert website visitors into customers?</b>
+        </p>
+        <p>A: Implement this 4-step sequence:</p>
+        <ol>
+          <li>
+            <strong>Identify:</strong> Use Hotjar to see where visitors hesitate
+          </li>
+          <li>
+            <strong>Segment:</strong> Build audiences based on engagement
+            thresholds
+          </li>
+          <li>
+            <strong>Message:</strong> Match ad copy to their specific friction
+            point
+          </li>
+          <li>
+            <strong>Optimize:</strong> A/B test landing pages for each segment
+          </li>
+        </ol>
+
+        <p>
+          <b>Q: How to retarget people on Facebook ads?</b>
+        </p>
+        <p>A: Beyond basic pixel setup:</p>
+        <ol>
+          <li>
+            Create custom conversions for key micro-actions (e.g., watching 75%
+            of a video)
+          </li>
+          <li>Use lookalike audiences of your best converters</li>
+          <li>
+            Implement Facebook&apos;s &quot;Engagement Custom Audiences&quot; to
+            retarget people who engaged with your Instagram content
+          </li>
+        </ol>
+
+        <p>
+          <b>Q: What are the 7 types of advertisements?</b>
+        </p>
+        <p>A: While all have retargeting applications:</p>
+        <ol>
+          <li>
+            <strong>Display ads:</strong> Best for visual products (e.g.,
+            fashion)
+          </li>
+          <li>
+            <strong>Search ads:</strong> Ideal for high-intent keywords
+          </li>
+          <li>
+            <strong>Social ads:</strong> Top choice for storytelling
+          </li>
+          <li>
+            <strong>Video ads:</strong> Highest engagement for complex products
+          </li>
+          <li>
+            <strong>Native ads:</strong> Blend in for better CTR
+          </li>
+          <li>
+            <strong>Radio ads:</strong> Effective for local service reminders
+          </li>
+          <li>
+            <strong>Retargeting ads:</strong> The glue connecting all channels
+          </li>
+        </ol>
+
+        <p>
+          <b>Q: How long should a retargeting campaign run?</b>
+        </p>
+        <p>A: Typically 30–60 days, but adjust based on:</p>
+        <ul>
+          <li>Short sales cycles (e.g., e-commerce): 14–30 days</li>
+          <li>Long decision processes (e.g., B2B SaaS): 60–90 days</li>
+        </ul>
+
+        <p>
+          <b>Q: What’s the biggest retargeting mistake?</b>
+        </p>
+        <p>
+          A: Showing generic ads to all visitors. Always segment audiences
+          (e.g., cart abandoners vs. blog readers) and tailor creatives.
         </p>
 
-        <h2>FAQ</h2>
-
         <p>
-          <b>Q: How long should a retargeting campaign run?</b> A: Typically
-          30–60 days, but adjust based on: - Short sales cycles (e.g.,
-          e-commerce): 14–30 days - Long decision processes (e.g., B2B SaaS):
-          60–90 days
+          <b>Q: Can retargeting work for local businesses?</b>
         </p>
-
         <p>
-          <b>Q: What’s the biggest retargeting mistake?</b> A: Showing generic
-          ads to all visitors. Always segment audiences (e.g., cart abandoners
-          vs. blog readers) and tailor creatives.
-        </p>
-
-        <p>
-          <b>Q: Can retargeting work for local businesses?</b> A: Absolutely.
-          Use geo-targeting + platforms like Facebook’s “Store Visits” objective
-          to drive foot traffic.
+          A: Absolutely. Use geo-targeting + platforms like Facebook’s “Store
+          Visits” objective to drive foot traffic.
         </p>
       </div>
 

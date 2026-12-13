@@ -90,7 +90,7 @@ export default function HowLongDoesSeoTakePage() {
         <h2 id="realistic-seo-timeline">The Realistic SEO Timeline for Indian Markets</h2>
 
         <h3>Month 0-3: Laying the Foundation</h3>
-        <p>This is when we fix what's broken. In our <Link href="/blogs/right-gold-case-study">Right Gold case study</Link>, correcting technical issues alone increased crawlability by 63% in eight weeks. Beyond the basics, we implement structured data markup (schema.org) for 38% better rich snippet eligibility, and conduct comprehensive competitor gap analysis using tools like Ahrefs and SEMrush.</p>
+        <p>This is when we fix what's broken. In our <Link href="/case-studies/right-gold-case-study">Right Gold case study</Link>, correcting technical issues alone increased crawlability by 63% in eight weeks. Beyond the basics, we implement structured data markup (schema.org) for 38% better rich snippet eligibility, and conduct comprehensive competitor gap analysis using tools like Ahrefs and SEMrush.</p>
 
         <p>Common early wins:</p>
         <ul>

@@ -106,13 +106,14 @@ export default function DigitalMarketingTrends2026Page() {
           The AI Revolution in Customer Experiences
         </h2>
         <img
-          src="/blog/digital-marketing-adclan.webp"
+          src="/blog/digital-marketing-adclan.png"
           alt="Digital Marketing Trends That Will Shape Business Growth"
           style={{
             width: "100%",
+            maxWidth: "600px",
             height: "auto",
             borderRadius: "12px",
-            margin: "24px 0",
+            margin: "24px auto",
             display: "block",
           }}
         />
@@ -334,35 +335,46 @@ export default function DigitalMarketingTrends2026Page() {
         <p>
           <b>Q: What is the 3-3-3 rule for marketing?</b>
         </p>
-        <p>
-          A: The 3-3-3 budget allocation framework: - 30% on proven performers
-          (Google Search, retargeting) - 30% scaling emerging winners
-          (best-performing social ads) - 30% testing innovations (AR try-ons,
-          voice search) - 10% for continuous optimization and analytics
-        </p>
+        <p>A: The 3-3-3 budget allocation framework:</p>
+        <ul>
+          <li>30% on proven performers (Google Search, retargeting)</li>
+          <li>30% scaling emerging winners (best-performing social ads)</li>
+          <li>30% testing innovations (AR try-ons, voice search)</li>
+          <li>10% for continuous optimization and analytics</li>
+        </ul>
 
         <p>
           <b>Q: How does digital marketing help business growth?</b>
         </p>
-        <p>
-          A: Beyond lead generation, digital marketing enables: - 24/7 customer
-          engagement through chatbots - Real-time price/testing (dynamic pricing
-          boosts margins by 5-15%) - Competitor benchmarking (track 17+ rival
-          metrics with tools like SEMrush) - Lifetime value optimization
-          (automated retention sequences)
-        </p>
+        <p>A: Beyond lead generation, digital marketing enables:</p>
+        <ul>
+          <li>24/7 customer engagement through chatbots</li>
+          <li>
+            Real-time price/testing (dynamic pricing boosts margins by 5-15%)
+          </li>
+          <li>
+            Competitor benchmarking (track 17+ rival metrics with tools like
+            SEMrush)
+          </li>
+          <li>Lifetime value optimization (automated retention sequences)</li>
+        </ul>
 
         <p>
           <b>Q: What are the top 10 digital marketing trends for 2026?</b>
         </p>
-        <p>
-          A: Prepare for: 1. AI-generated personalized video at scale 2. Voice
-          commerce through smart speakers 3. Holographic product demonstrations
-          4. Emotion recognition for content optimization 5. Blockchain-based
-          loyalty programs 6. Neuro-marketing integration 7. Autonomous campaign
-          optimization 8. Predictive inventory-linked ads 9. VR shopping
-          experiences 10. Biometric authentication for payments
-        </p>
+        <p>A: Prepare for:</p>
+        <ol>
+          <li>AI-generated personalized video at scale</li>
+          <li>Voice commerce through smart speakers</li>
+          <li>Holographic product demonstrations</li>
+          <li>Emotion recognition for content optimization</li>
+          <li>Blockchain-based loyalty programs</li>
+          <li>Neuro-marketing integration</li>
+          <li>Autonomous campaign optimization</li>
+          <li>Predictive inventory-linked ads</li>
+          <li>VR shopping experiences</li>
+          <li>Biometric authentication for payments</li>
+        </ol>
 
         <p>
           For implementation support, our{" "}

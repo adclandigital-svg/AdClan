@@ -101,9 +101,10 @@ export default function WhyYourWebsiteIsntRankingPage() {
           alt="Why Is Your Website Not Ranking on Google?"
           style={{
             width: "100%",
+            maxWidth: "600px",
             height: "auto",
             borderRadius: "12px",
-            margin: "24px 0",
+            margin: "24px auto",
             display: "block",
           }}
         />
