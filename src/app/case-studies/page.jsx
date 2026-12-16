@@ -5,6 +5,15 @@ import "./case-studies.css";
 
 const blogs = [
   {
+    id: 9,
+    title: "Smile Train — A 360° Campaign: Five Platforms. One Cause. 14M+ Impressions.",
+    category: "Case Study",
+    date: "December 2026",
+    readTime: "6 min read",
+    img: "/projects/our-craft/smile-train.webp",
+    link: "/case-studies/smile-train-360-case-study",
+  },
+  {
     id: 8,
     title: "Right Gold – Turning Trust into Sales Through Strategic Video Marketing",
     category: "Case Study",

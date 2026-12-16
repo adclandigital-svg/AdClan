@@ -1,108 +1,53 @@
 "use client";
 
-import "./inner-case-study.css";
+import CaseStudyLayout from "@/components/case-studies/CaseStudyLayout";
 
-export default function BlogPage() {
+export default function DigitalMarketingDelhiNcrCaseStudyPage() {
   return (
-    <article className="blog-page">
-      <div className="blog-container">
-
-        {/* BLOG HEADER */}
-
-        <header className="blog-header">
-          <h1>
-            Digital Marketing Agency in Delhi NCR: Your Growth Catalyst in a
-            Hyperconnected World
-          </h1>
-
-          <div className="blog-meta">
-            <span>Adclan Media</span>
-            <span>March 2026</span>
-            <span>5 min read</span>
-          </div>
-        </header>
-
-        {/* INTRO */}
-
+    <CaseStudyLayout
+      breadcrumb="Delhi NCR Digital Growth"
+      title="Digital Marketing Agency in Delhi NCR"
+      subtitle="Your Growth Catalyst in a Hyperconnected World"
+      tagline="How a specialized digital marketing agency in Delhi NCR blends localized expertise with global best practices to drive measurable business outcomes."
+      tags={["Hyperlocal Strategy", "Intent Mapping", "Attribution", "DOOH & AI"]}
+      factLine="Delhi NCR · March 2026 · 5-Pillar Growth Blueprint"
+      featuredImage={{
+        src: "/case-studies/artboard-1.webp",
+        alt: "Digital Marketing Agency in Delhi NCR",
+      }}
+      stats={[
+        { value: "5X", label: "D2C Ayurveda Scale" },
+        { value: "5-Pillar", label: "Growth Framework" },
+        { value: "38%", label: "Conversational AI Adoption" },
+        { value: "210%", label: "Community Channel Surge" },
+      ]}
+      navItems={[
+        { id: "hyperlocal", label: "Hyperlocal Strategy" },
+        { id: "framework", label: "5-Pillar Framework" },
+        { id: "case-study", label: "Real-World Case" },
+        { id: "channels", label: "Emerging Channels" },
+        { id: "vet-agencies", label: "Vetting Agencies" },
+        { id: "faq", label: "FAQs" },
+        { id: "future", label: "The Road Ahead" },
+      ]}
+      ctaTitle="Ready to scale across Delhi NCR with a hyperlocal strategy?"
+    >
+      <section className="cs-ref-section" id="hyperlocal">
+        <p className="cs-ref-eyebrow">Regional Insights</p>
+        <h2>Why Delhi NCR Businesses Need a Hyperlocal Digital Strategy</h2>
         <p>
           The Delhi National Capital Region (NCR) isn’t just India’s economic
           powerhouse—it’s a digital battleground where brands compete for
           attention across search engines, social platforms, and emerging
           channels.
         </p>
-
-        <p>
-          A specialized digital marketing agency in Delhi NCR acts as your
-          strategic ally, blending localized expertise with global best
-          practices to drive measurable business outcomes.
-        </p>
-
-        {/* TABLE OF CONTENTS */}
-
-        <div className="toc">
-          <h3>Table of Contents</h3>
-
-          <ul>
-            <li>
-              <a href="#hyperlocal">
-                Why Delhi NCR Businesses Need a Hyperlocal Digital Strategy
-              </a>
-            </li>
-
-            <li>
-              <a href="#framework">
-                The 5-Pillar Framework Top Agencies Use
-              </a>
-            </li>
-
-            <li>
-              <a href="#case-study">
-                Real-World Case Study
-              </a>
-            </li>
-
-            <li>
-              <a href="#channels">
-                Emerging Channels Worth Your Budget in 2026
-              </a>
-            </li>
-
-            <li>
-              <a href="#vet-agencies">
-                How to Vet Agencies
-              </a>
-            </li>
-
-            <li>
-              <a href="#faq">
-                FAQs
-              </a>
-            </li>
-
-            <li>
-              <a href="#future">
-                The Road Ahead
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        {/* SECTION 1 */}
-
-        <h2 id="hyperlocal">
-          Why Delhi NCR Businesses Need a Hyperlocal Digital Strategy
-        </h2>
-
         <p>
           Delhi NCR’s digital landscape mirrors its cultural diversity:
-          multilingual, fragmented across platforms, and driven by
-          mobile-first users.
+          multilingual, fragmented across platforms, and driven by mobile-first
+          users.
         </p>
-
-        <ul>
-          <li>
-            Search behavior varies between Gurugram, Noida, and Faridabad
-          </li>
+        <ul className="cs-ref-checklist">
+          <li>Search behavior varies between Gurugram, Noida, and Faridabad</li>
           <li>
             LinkedIn dominates B2B hubs while Instagram performs better for
             younger audiences
@@ -111,133 +56,105 @@ export default function BlogPage() {
             Festive marketing campaigns begin earlier than most Indian regions
           </li>
         </ul>
+      </section>
 
-        {/* SECTION 2 */}
-
-        <h2 id="framework">
-          The 5-Pillar Framework Top Agencies Use
-        </h2>
-
+      <section className="cs-ref-section" id="framework">
+        <p className="cs-ref-eyebrow">Methodology</p>
+        <h2>The 5-Pillar Framework Top Agencies Use</h2>
         <h3>1. Intent Mapping Before Keyword Targeting</h3>
-
         <p>
           Leading agencies reverse-engineer campaigns around the buyer journey:
           awareness, consideration, decision, and loyalty.
         </p>
-
         <h3>2. Platform-Agnostic Performance Attribution</h3>
-
         <p>
           With privacy changes and cookie deprecation, agencies rely on
           probabilistic modeling and multi-touch attribution.
         </p>
-
         <h3>3. Creative That Breaks Through Algorithmic Noise</h3>
-
         <p>
           Delhi NCR’s information overload demands engaging creatives such as
           interactive tools, voice search content, and AR-based experiences.
         </p>
+      </section>
 
-        {/* SECTION 3 */}
-
-        <h2 id="case-study">
-          Real-World Case: How a D2C Ayurveda Brand Scaled 5X
-        </h2>
-
-        <p>
+      <section className="cs-ref-section" id="case-study">
+        <p className="cs-ref-eyebrow">Proof Point</p>
+        <h2>Real-World Case: How a D2C Ayurveda Brand Scaled 5X</h2>
+        <div className="cs-ref-callout">
           A Noida-based skincare startup increased conversions dramatically by
           improving checkout UX, repurposing content, and launching WhatsApp
           commerce campaigns.
-        </p>
+        </div>
+      </section>
 
-        {/* SECTION 4 */}
-
-        <h2 id="channels">
-          Emerging Channels Worth Your Budget in 2026
-        </h2>
-
-        <table className="blog-table">
-
-          <thead>
-            <tr>
-              <th>Channel</th>
-              <th>Delhi NCR Adoption</th>
-              <th>Best For</th>
-            </tr>
-          </thead>
-
+      <section className="cs-ref-section" id="channels">
+        <p className="cs-ref-eyebrow">2026 Outlook</p>
+        <h2>Emerging Channels Worth Your Budget in 2026</h2>
+        <table className="cs-ref-fact-table">
           <tbody>
-
+            <tr>
+              <td>Channel</td>
+              <td>Delhi NCR Adoption · Best For</td>
+            </tr>
             <tr>
               <td>Conversational AI Bots</td>
-              <td>38% of e-commerce</td>
-              <td>High-intent queries</td>
+              <td>38% of e-commerce · High-intent queries</td>
             </tr>
-
             <tr>
               <td>Programmatic DOOH</td>
-              <td>12% YoY growth</td>
-              <td>Branding near metro stations</td>
+              <td>12% YoY growth · Branding near metro stations</td>
             </tr>
-
             <tr>
               <td>Telegram Communities</td>
-              <td>210% surge</td>
-              <td>Niche launches</td>
+              <td>210% surge · Niche launches</td>
             </tr>
-
           </tbody>
-
         </table>
+      </section>
 
-        {/* SECTION 5 */}
-
-        <h2 id="vet-agencies">
-          How to Vet Agencies
-        </h2>
-
-        <ul>
+      <section className="cs-ref-section" id="vet-agencies">
+        <p className="cs-ref-eyebrow">Evaluation</p>
+        <h2>How to Vet Agencies</h2>
+        <ul className="cs-ref-checklist">
           <li>Transparency in analytics reporting</li>
           <li>Strong marketing tech stack</li>
           <li>Industry-specific expertise</li>
           <li>Flexible contracts</li>
           <li>Crisis management capability</li>
         </ul>
+      </section>
 
-        {/* SECTION 6 */}
+      <section className="cs-ref-section cs-ref-faq" id="faq">
+        <p className="cs-ref-eyebrow">FAQ</p>
+        <h2>Frequently Asked Questions</h2>
+        <details open>
+          <summary>What’s the cost difference in Delhi NCR?</summary>
+          <p className="faq-body">
+            Agencies in Delhi NCR typically charge 15-20% more than other
+            metros due to higher talent costs.
+          </p>
+        </details>
+        <details>
+          <summary>How long does SEO take?</summary>
+          <p className="faq-body">
+            Competitive keywords may take 6-9 months, while informational
+            queries can rank in 60-90 days.
+          </p>
+        </details>
+      </section>
 
-        <h2 id="faq">
-          FAQs
-        </h2>
-
-        <h4>What’s the cost difference in Delhi NCR?</h4>
-
-        <p>
-          Agencies in Delhi NCR typically charge 15-20% more than other metros
-          due to higher talent costs.
-        </p>
-
-        <h4>How long does SEO take?</h4>
-
-        <p>
-          Competitive keywords may take 6-9 months, while informational queries
-          can rank in 60-90 days.
-        </p>
-
-        {/* SECTION 7 */}
-
-        <h2 id="future">
-          The Road Ahead
-        </h2>
-
-        <p>
-          The future of digital marketing in Delhi NCR will rely heavily on
-          AI-driven creative optimization, first-party data strategies, and
-          hyper-local targeting.
-        </p>
-
-      </div>
-    </article>
+      <section className="cs-ref-section" id="future">
+        <p className="cs-ref-eyebrow">Key Takeaway</p>
+        <h2>The Road Ahead</h2>
+        <div className="cs-ref-takeaway">
+          <p className="q">
+            &quot;The future of digital marketing in Delhi NCR will rely heavily
+            on AI-driven creative optimization, first-party data strategies, and
+            hyper-local targeting.&quot;
+          </p>
+        </div>
+      </section>
+    </CaseStudyLayout>
   );
 }
