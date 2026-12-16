@@ -17,6 +17,9 @@ export const metadata = {
     "marketing agency, branding, digital marketing, creative agency, adclan",
   authors: [{ name: "Adclan Media" }],
   metadataBase: new URL("https://adclan.in"),
+  verification: {
+    google: "RLbZRqDLAhfKTBWW5y6ExFq7YfL_ub7D_IepRZOjWsU",
+  },
   openGraph: {
     title: "Adclan Media | Creative Marketing Agency",
     description:
