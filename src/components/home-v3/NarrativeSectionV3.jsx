@@ -40,7 +40,7 @@ const LEADERSHIP_TEAM = [
     role: "Chief Operation Officer",
     roleLines: ["Chief Operation", "Officer"],
     location: "New Delhi Headquarters",
-    image: "/about/leader-cco.jpg",
+    image: "/about/sapna.webp",
     bio: [
       "Sapna Shukla serves as Chief Operation Officer at AdClan, overseeing end-to-end agency operations, cross-functional delivery, and client servicing excellence across brand design, commercial production, and multi-channel campaigns.",
       "With extensive experience streamlining high-velocity creative and media workflows, Sapna ensures every engagement moves seamlessly from strategic blueprint to flawless execution while upholding AdClan's benchmark quality standards.",
@@ -327,9 +327,8 @@ export default function NarrativeSectionV3({ isStandalone = false }) {
 
           {/* In-Place 3-Column Sliding Stage */}
           <div
-            className={`v3-team-stage ${activeLeader ? "is-expanded" : ""} ${
-              isClosing ? "is-closing" : ""
-            }`}
+            className={`v3-team-stage ${activeLeader ? "is-expanded" : ""} ${isClosing ? "is-closing" : ""
+              }`}
           >
             {LEADERSHIP_TEAM.map((leader, index) => {
               const isActive = activeLeader?.id === leader.id;
@@ -338,9 +337,8 @@ export default function NarrativeSectionV3({ isStandalone = false }) {
               return (
                 <div
                   key={leader.id}
-                  className={`v3-team-card-slot slot-${index} ${
-                    isActive ? "is-active" : ""
-                  } ${isOther ? "is-hidden" : ""}`}
+                  className={`v3-team-card-slot slot-${index} ${isActive ? "is-active" : ""
+                    } ${isOther ? "is-hidden" : ""}`}
                   onClick={() =>
                     isActive ? handleClose() : handleSelectLeader(leader.id)
                   }
@@ -388,9 +386,8 @@ export default function NarrativeSectionV3({ isStandalone = false }) {
             {/* In-Place Details Panel Spanning Columns 2 & 3 */}
             {activeLeader && (
               <div
-                className={`v3-team-details-panel ${
-                  isClosing ? "is-closing" : ""
-                }`}
+                className={`v3-team-details-panel ${isClosing ? "is-closing" : ""
+                  }`}
               >
                 {/* Column 1: Identity */}
                 <div className="v3-ogilvy-col-identity">
