@@ -128,10 +128,10 @@ export default function HomeV3Footer() {
             <h5 className="v3-col-title">NAVIGATION</h5>
             <ul className="v3-footer-link-list">
               <li>
-                <a href="#craft">
+                <Link href="/home-v3#craft">
                   <span className="v3-link-dash" />
                   <span>Our Craft</span>
-                </a>
+                </Link>
               </li>
               <li>
                 <Link href="/home-v3/work">
@@ -158,10 +158,10 @@ export default function HomeV3Footer() {
                 </Link>
               </li>
               <li>
-                <a href="#stories">
+                <Link href="/home-v3#stories">
                   <span className="v3-link-dash" />
                   <span>Journal</span>
-                </a>
+                </Link>
               </li>
               <li>
                 <Link href="/home-v3/connect">

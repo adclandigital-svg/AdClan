@@ -3,6 +3,8 @@
 import React, { useRef } from "react";
 import { useParams, notFound } from "next/navigation";
 import { PROJECTS } from "@/data/projectData";
+import { MISSING_SINGLE_PROJECTS } from "@/data/missingSingleProjects";
+import SingleProjectView from "@/components/projects/SingleProjectView";
 import "./project-detail.css";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -18,6 +20,11 @@ export default function ProjectDetailPage() {
   const pageRef = useRef(null);
   const { slug } = useParams();
   const overlayRef = useRef(null);
+
+  const missingProject = MISSING_SINGLE_PROJECTS[slug];
+  if (missingProject) {
+    return <SingleProjectView project={missingProject} />;
+  }
 
   const project = PROJECTS.find((p) => p.slug === slug);
   if (!project) return notFound();
