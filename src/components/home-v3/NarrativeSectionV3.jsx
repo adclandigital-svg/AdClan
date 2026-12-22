@@ -30,7 +30,7 @@ const LEADERSHIP_TEAM = [
     ],
     contact: [
       { label: "LinkedIn", url: "https://www.linkedin.com" },
-      { label: "Email", url: "mailto:sandeep@adclan.in" },
+      { label: "Email", url: "mailto:info@adclan.in" },
     ],
   },
   {
@@ -68,11 +68,9 @@ const LEADERSHIP_TEAM = [
     role: "General Manager Media",
     roleLines: ["General Manager", "Media"],
     location: "New Delhi Headquarters",
-    image: "/about/leader-cso.jpg",
+    image: "/about/rahul_chaddha.webp",
     bio: [
-      "Rahul Chadha serves as General Manager Media at AdClan, leading media strategy, planning, and buying across television, radio, print, outdoor, and digital performance channels.",
-      "Having architected high-impact media campaigns for leading retail, real estate, FMCG, and D2C brands, Rahul specializes in maximizing reach, frequency, and measurable ROI through data-backed channel orchestration.",
-      "He works closely with broadcast networks, digital platforms, and internal strategy teams to ensure clients achieve commanding market visibility and sustainable commercial velocity.",
+      "A results-driven Media, Operations & Business Management Professional with extensive expertise in end-to-end media planning and campaign execution, agency operations, team management, and financial coordination. Combines strategic thinking with strong operational capabilities in budget optimisation, vendor and client relationship management, and performance analytics. Specialises in Data Analysis, business intelligence, process improvement, and data-driven decision-making. Recognised for streamlining workflows, maximising resource efficiency, strengthening stakeholder relationships, and ensuring seamless execution of business objectives through effective leadership and operational excellence.",
     ],
     press: [
       {

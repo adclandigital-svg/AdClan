@@ -151,93 +151,129 @@ export const MISSING_SINGLE_PROJECTS = {
     ],
   },
 
-  // 15 projects without inner sub-pages (page opens with featured image & shell; details pending)
+  // Projects updated from Clients Slide Report PDF
   "dayal-opticals": {
-    badge: "Radio",
+    badge: "Social Media · Digital & Creative",
     title: "Dayal Opticals",
     image: "/projects/our-craft/dayal-opticals.webp",
     description:
-      "In-Store Experience & Radio Campaign — detailed case breakdown coming soon.",
+      "We developed digital creatives and social media content for Dayal Opticals, focusing on showcasing its eyewear collection through appealing visuals, product-led communication, and engaging brand storytelling to strengthen its online presence and connect with potential customers.",
     works: [
       {
-        title: "Radio Campaign",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "🎧",
+        title: "Digital & Creative",
+        desc: "Social media creatives and digital content designed for Dayal Opticals, highlighting its eyewear offerings through engaging visuals and consistent brand communication.",
+        icon: "🎨",
+        link: "/contact",
+      },
+      {
+        title: "Social Media Storytelling",
+        desc: "Eye-catching social media creatives crafted to showcase eyewear collections and enhance Dayal Opticals' digital presence.",
+        icon: "📱",
         link: "/contact",
       },
     ],
   },
   "kbm-foods": {
-    badge: "Social Media",
+    badge: "Social Media · Digital & Creative",
     title: "KBM Foods",
     image: "/projects/our-craft/kbm-foods.webp",
     description:
-      "The Classic Indian Sip Jal Jeera — detailed campaign breakdown coming soon.",
+      "We created digital and creative content for KBM FOODS, focusing on building a consistent social media presence through engaging visual communication, product-focused creatives, and brand-led storytelling designed to strengthen brand identity and connect with its target audience.",
     works: [
       {
-        title: "Social Media",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
+        title: "Digital & Creative",
+        desc: "Social media creatives and digital content developed for KBM FOODS, showcasing its products through engaging visuals and consistent brand communication.",
+        icon: "🎨",
+        link: "/contact",
+      },
+      {
+        title: "Social Media Campaigns",
+        desc: "Engaging social media creatives designed to showcase KBM FOODS products and strengthen its digital brand presence.",
         icon: "📱",
         link: "/contact",
       },
     ],
   },
   "fw-group": {
-    badge: "Design & OOH",
+    badge: "Lift Branding · Creative",
     title: "FW Group",
     image: "/projects/our-craft/fm-group.webp",
     description:
-      "Future Estate Luxury Residences — detailed campaign breakdown coming soon.",
+      "We partnered with FW Groups to design high-impact lift branding creatives positioned inside prime residential and commercial elevators, capturing undivided commuter attention to drive brand recall and qualified real estate inquiries.",
     works: [
       {
-        title: "Design & OOH",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
+        title: "Lift Branding & Creative",
+        desc: "Strategic lift branding creatives crafted for FW Groups, combining clean architectural visuals with concise, high-impact messaging to maximize daily impressions and buyer engagement inside captive spaces.",
         icon: "🎨",
+        link: "/contact",
+      },
+      {
+        title: "Elevator Branding Panels",
+        desc: "High-visibility elevator branding panels engineered for sharp visual recall, premium real estate positioning, and repeated daily audience exposure.",
+        icon: "🏢",
         link: "/contact",
       },
     ],
   },
   "rba-group": {
-    badge: "Design & Social Media",
+    badge: "Social Media · Website, Digital & Creative",
     title: "RBA Group",
     image: "/projects/our-craft/rba-group.webp",
     description:
-      "RBA Home Town Dream Living Billboard — detailed campaign breakdown coming soon.",
+      "We developed a digital presence for RBA Group through website development and creative digital communication, focusing on creating a professional online identity, presenting its business offerings effectively, and strengthening brand visibility across digital platforms.",
     works: [
       {
-        title: "Design & Social Media",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
+        title: "Website Development",
+        desc: "A complete digital development and creative initiative for RBA Group, combining website development with social media content to establish a strong and consistent online brand presence.",
+        icon: "🌐",
+        link: "/contact",
+      },
+      {
+        title: "Digital & Creative",
+        desc: "Professional website development and engaging digital creatives designed to strengthen RBA Group's online presence and brand identity.",
         icon: "🎨",
         link: "/contact",
       },
     ],
   },
   "rudra-group": {
-    badge: "Design & Social Media",
+    badge: "Social Media · Website, Digital & Creatives",
     title: "RUDRA Group",
     image: "/projects/our-craft/rudra-group.webp",
     description:
-      "Palace Heights Integrated Campaign — detailed campaign breakdown coming soon.",
+      "We partnered with Rudra Group to execute a high-impact brand and campaign communication strategy focused on elevating market presence, driving qualified inquiries, and reinforcing trust across key target audiences.",
     works: [
       {
-        title: "Design & Social Media",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
+        title: "Website Development & Creatives",
+        desc: "Strategic branding and campaign creatives crafted for Rudra Group, blending modern visual storytelling with high-conversion messaging to strengthen recall and buyer engagement.",
+        icon: "🌐",
+        link: "/contact",
+      },
+      {
+        title: "Brand Visuals & OOH Assets",
+        desc: "High-impact brand visuals and campaign assets designed for digital platforms, print placements, and large-format outdoor visibility.",
         icon: "🎨",
         link: "/contact",
       },
     ],
   },
   revfin: {
-    badge: "Design & OOH",
+    badge: "FM Radio · Hoarding & Radio Campaign",
     title: "Revfin",
     image: "/projects/our-craft/revfin.webp",
     description:
-      "E-Rickshaw Loan Financial Empowerment — detailed campaign breakdown coming soon.",
+      "We developed an integrated outdoor and radio advertising campaign for REVFIN, combining high-visibility hoarding creatives with impactful radio communication to strengthen brand awareness, reach diverse audiences, and reinforce brand recall across key consumer touchpoints.",
     works: [
       {
-        title: "Design & OOH",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "🎨",
+        title: "Hoarding & Outdoor",
+        desc: "An integrated hoarding and FM radio campaign for REVFIN, designed to increase brand visibility, expand audience reach, and create stronger brand recall through outdoor and audio advertising.",
+        icon: "📢",
+        link: "/contact",
+      },
+      {
+        title: "FM Radio Campaign",
+        desc: "High-impact outdoor creatives and radio campaigns designed to build REVFIN's brand awareness and connect with audiences across multiple platforms.",
+        icon: "🎧",
         link: "/contact",
       },
     ],
@@ -258,31 +294,43 @@ export const MISSING_SINGLE_PROJECTS = {
     ],
   },
   "jaipur-jewellers": {
-    badge: "Social Media",
+    badge: "Social Media · Digital & Creative",
     title: "Jaipur Jewellers",
     image: "/projects/our-craft/jaipur-jewellers.webp",
     description:
-      "Royal Gold Bangles & Bridal Elegance — detailed campaign breakdown coming soon.",
+      "We partnered with Jaipur Jewellers to deliver visually rich digital and creative campaigns designed to showcase intricate craftsmanship, build buyer trust, and drive high-intent showroom and online inquiries.",
     works: [
       {
-        title: "Social Media",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "📱",
+        title: "Digital & Creative",
+        desc: "Luxury jewellery branding and digital creatives crafted for Jaipur Jewellers, blending heritage aesthetics with scroll-stopping visual storytelling to elevate brand recall and engagement.",
+        icon: "🎨",
+        link: "/contact",
+      },
+      {
+        title: "Festive & Bridal Social Creatives",
+        desc: "High-impact digital posts, collection showcases, and social-first creatives engineered for festive promotions, bridal campaigns, and modern jewellery storytelling.",
+        icon: "💎",
         link: "/contact",
       },
     ],
   },
   omaxe: {
-    badge: "Radio",
+    badge: "Newspaper Print",
     title: "OMAXE",
     image: "/projects/our-craft/omaxe.webp",
     description:
-      "Omaxe Chowk Iconic Commercial Landmark — detailed campaign breakdown coming soon.",
+      "We partnered with Omaxe to amplify their real estate presence through strategic newspaper advertising, leveraging high-impact print creatives and targeted placements across leading dailies to maximize reach and drive qualified homebuyer and investor inquiries.",
     works: [
       {
-        title: "Radio Campaign",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "🎧",
+        title: "Newspaper Print",
+        desc: "High-impact newspaper print campaigns crafted for Omaxe, blending bold architectural visuals with clear, conversion-focused messaging to reinforce legacy trust, recall, and strong site-visit intent.",
+        icon: "📰",
+        link: "/contact",
+      },
+      {
+        title: "Print-Ready Real Estate Creatives",
+        desc: "Print-ready newspaper creatives engineered for prominent daily visibility, strong visual hierarchy, and high-response residential and commercial real estate branding.",
+        icon: "🏢",
         link: "/contact",
       },
     ],
@@ -303,76 +351,106 @@ export const MISSING_SINGLE_PROJECTS = {
     ],
   },
   "gha-food": {
-    badge: "Website Development & Social Media",
+    badge: "Digital & Social Media",
     title: "GHA Food",
     image: "/projects/our-craft/gha-food.webp",
     description:
-      "Mayur Premium Cookies Launch — detailed campaign breakdown coming soon.",
+      "We partnered with GHA Foods to build a fresh, appetizing digital and creative presence showcasing their bakery range—from traditional cookies and rusks to eggless cupcakes—designed to drive brand recall and consumer engagement.",
     works: [
       {
-        title: "Website & Social Media",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "🌐",
+        title: "Digital & Creative",
+        desc: "FMCG food branding and digital creatives crafted for GHA Foods, combining warm, homemade-style visual storytelling with scroll-stopping social content to elevate shelf appeal and audience connection.",
+        icon: "🎨",
+        link: "/contact",
+      },
+      {
+        title: "Product & Festive Creatives",
+        desc: "High-impact product creatives, festive posts, and social-first visuals engineered for digital campaigns, product launches, and everyday bakery storytelling.",
+        icon: "🍪",
         link: "/contact",
       },
     ],
   },
   "sugandh-tea": {
-    badge: "Social Media",
+    badge: "Social Media · Influencer & Creative",
     title: "SUGANDH Tea",
     image: "/projects/our-craft/sugandh-tea.webp",
     description:
-      "Har Sip Mein Elaichi Ki Khushboo — detailed campaign breakdown coming soon.",
+      "We developed an integrated digital and influencer marketing campaign for Sugandh Tea, combining engaging social media creatives, product-focused content, and influencer collaborations to showcase the brand's tea range, build consumer awareness, and create meaningful connections with tea lovers across digital platforms.",
     works: [
       {
-        title: "Social Media",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "📱",
+        title: "Influencer Marketing",
+        desc: "An integrated social media campaign for Sugandh Tea, featuring influencer collaborations and creative digital content to increase brand visibility, highlight product appeal, and connect with a wider audience.",
+        icon: "⭐",
         link: "/contact",
       },
-    ],
-  },
-  civitech: {
-    badge: "Design",
-    title: "CIVITECH",
-    image: "/projects/our-craft/civitech.webp",
-    description:
-      "Turn the Key to a New World — detailed campaign breakdown coming soon.",
-    works: [
       {
-        title: "Brand Design",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
+        title: "Digital & Creative",
+        desc: "Influencer-led content and engaging social media creatives crafted to showcase Sugandh Tea and strengthen its digital brand presence.",
         icon: "🎨",
         link: "/contact",
       },
     ],
   },
+  civitech: {
+    badge: "Digital & Social Media",
+    title: "CIVITECH",
+    image: "/projects/our-craft/civitech.webp",
+    description:
+      "We partnered with Civitech Developers to craft a refined digital and creative campaign highlighting their luxury residential and commercial developments in Noida—centered on their \"Spaces for Happiness\" promise of sustainable design, quality construction, and timely delivery.",
+    works: [
+      {
+        title: "Digital & Creative",
+        desc: "Real estate branding and digital creatives crafted for Civitech, blending architectural elegance with trust-led storytelling to elevate brand recall and drive qualified homebuyer inquiries.",
+        icon: "🎨",
+        link: "/contact",
+      },
+      {
+        title: "Social & Project Visuals",
+        desc: "High-impact social creatives, project highlight visuals, and digital campaign assets designed for modern real estate branding and audience engagement.",
+        icon: "🏢",
+        link: "/contact",
+      },
+    ],
+  },
   galaxy: {
-    badge: "Radio, OOH & Print",
+    badge: "Newspaper Print",
     title: "GALAXY",
     image: "/projects/our-craft/galaxy.webp",
     description:
-      "Sawasdee Heights Premium Residences — detailed campaign breakdown coming soon.",
+      "We partnered with Galaxy to amplify their brand presence through strategic newspaper advertising, leveraging high-impact print creatives and targeted placements to maximize reach and drive qualified real estate inquiries.",
     works: [
       {
-        title: "Radio, OOH & Print",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "📢",
+        title: "Newspaper Print",
+        desc: "High-impact newspaper print campaigns crafted for Galaxy, blending bold architectural visuals with clear, conversion-focused messaging to capture reader attention and boost brand recall.",
+        icon: "📰",
+        link: "/contact",
+      },
+      {
+        title: "Print-Ready Creatives",
+        desc: "Print-ready newspaper creatives designed for maximum visibility, strong visual hierarchy, and high-response real estate branding.",
+        icon: "🏢",
         link: "/contact",
       },
     ],
   },
   kidsmate: {
-    badge: "Brand Ambassador",
+    badge: "Celebrity Management",
     title: "KIDSMATE",
     image: "/projects/our-craft/kidsmate.webp",
     description:
-      "Shweta Tiwari — Brand Ambassador — detailed campaign breakdown coming soon.",
+      "We worked on a celebrity brand ambassador campaign for KIDSMATE, focusing on building brand recognition, strengthening audience trust, and creating a relatable brand identity through celebrity association and strategic campaign storytelling.",
     works: [
       {
-        title: "Celebrity Endorsement",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
+        title: "Celebrity Management",
+        desc: "A celebrity-led brand ambassador campaign for KIDSMATE, designed to strengthen brand visibility, build consumer trust, and establish a stronger connection with its target audience.",
         icon: "⭐",
+        link: "/contact",
+      },
+      {
+        title: "Brand Ambassador Storytelling",
+        desc: "Celebrity-led brand campaigns crafted to boost KIDSMATE's visibility, credibility, and audience engagement through impactful brand storytelling.",
+        icon: "🎤",
         link: "/contact",
       },
     ],
@@ -393,16 +471,22 @@ export const MISSING_SINGLE_PROJECTS = {
     ],
   },
   "ashiana-housing": {
-    badge: "Real Estate Campaign",
+    badge: "Newspaper & Magazine Print",
     title: "Ashiana Housing",
     image: "/home/main_banner/ban-7.webp",
     description:
-      "Ashiana Housing — detailed project breakdown coming soon.",
+      "Amplifying Ashiana’s brand presence through strategic newspaper advertising, leveraging impactful print creatives and targeted media placements to enhance brand visibility, build trust, and connect with potential homebuyers across key markets.",
     works: [
       {
-        title: "Digital & Creatives",
-        desc: "Campaign details will be updated soon. Get in touch to learn more.",
-        icon: "🎨",
+        title: "Newspaper & Magazine Print",
+        desc: "Luxury real estate branding and campaign creatives crafted for Ashiana Amaya, blending architectural elegance with high-conversion visual storytelling.",
+        icon: "📰",
+        link: "/projects/ashiana-amaya/creatives",
+      },
+      {
+        title: "Architectural Lifestyle Visuals",
+        desc: "Architectural lifestyle visuals designed for digital campaigns, outdoor displays, and modern real estate branding.",
+        icon: "🏢",
         link: "/projects/ashiana-amaya/creatives",
       },
     ],
