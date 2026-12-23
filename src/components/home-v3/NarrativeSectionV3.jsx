@@ -152,7 +152,7 @@ export default function NarrativeSectionV3({ isStandalone = false }) {
           <div className="col-12 col-lg-6 v3-narrative-col-left">
             <div className="v3-narrative-image-wrapper">
               <img
-                src="/home-v3/narrative_studio_adclan.jpg"
+                src="/home-v3/narrative_studio_adclan.webp"
                 alt="AdClan Atelier of Strategic Design"
                 className="v3-narrative-studio-img"
                 loading="lazy"
