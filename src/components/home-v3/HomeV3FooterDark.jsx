@@ -64,7 +64,7 @@ export default function HomeV3FooterDark() {
 
             <div className="col-12 col-lg-4 text-lg-end">
               <div className="v3-footer-cta-actions">
-                <Link href="/home-v3/connect" className="v3-footer-cta-btn-primary">
+                <Link href="/connect" className="v3-footer-cta-btn-primary">
                   <span>START A BRIEFING</span>
                   <div className="v3-btn-arrow-wrap">
                     <ArrowUpRight size={17} />
@@ -130,43 +130,43 @@ export default function HomeV3FooterDark() {
             <h5 className="v3-col-title">NAVIGATION</h5>
             <ul className="v3-footer-link-list">
               <li>
-                <Link href="/home-v3#craft">
+                <Link href="/#craft">
                   <span className="v3-link-dash" />
                   <span>Our Craft</span>
                 </Link>
               </li>
               <li>
-                <Link href="/home-v3/work">
+                <Link href="/work">
                   <span className="v3-link-dash" />
                   <span>Work Portfolio</span>
                 </Link>
               </li>
               <li>
-                <Link href="/home-v3/narrative">
+                <Link href="/narrative">
                   <span className="v3-link-dash" />
                   <span>Brand Narrative</span>
                 </Link>
               </li>
               <li>
-                <Link href="/home-v3/expertise">
+                <Link href="/expertise">
                   <span className="v3-link-dash" />
                   <span>Expertise</span>
                 </Link>
               </li>
               <li>
-                <Link href="/home-v3/brands">
+                <Link href="/brands">
                   <span className="v3-link-dash" />
                   <span>Client Roster</span>
                 </Link>
               </li>
               <li>
-                <Link href="/home-v3#stories">
+                <Link href="/#stories">
                   <span className="v3-link-dash" />
                   <span>Journal</span>
                 </Link>
               </li>
               <li>
-                <Link href="/home-v3/connect">
+                <Link href="/connect">
                   <span className="v3-link-dash" />
                   <span>Reach Us</span>
                 </Link>

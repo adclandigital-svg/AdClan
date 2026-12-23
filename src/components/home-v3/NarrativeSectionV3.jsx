@@ -21,11 +21,11 @@ const LEADERSHIP_TEAM = [
     press: [
       {
         title: "Sandeep Dubey on Leading AdClan's FMCG & Media Transformations",
-        url: "/home-v3/work",
+        url: "/work",
       },
       {
         title: "Keynote: The Power of Heartland Brand Storytelling",
-        url: "/home-v3/work",
+        url: "/work",
       },
     ],
     contact: [
@@ -49,11 +49,11 @@ const LEADERSHIP_TEAM = [
     press: [
       {
         title: "Sapna Shukla on Scaling Operational Excellence at AdClan",
-        url: "/home-v3/work",
+        url: "/work",
       },
       {
         title: "Building High-Performance Creative & Media Delivery Systems",
-        url: "/home-v3/work",
+        url: "/work",
       },
     ],
     contact: [
@@ -76,11 +76,11 @@ const LEADERSHIP_TEAM = [
       {
         title:
           "Rahul Chadha on Omnichannel Media Synergy & Primetime Broadcast Reach",
-        url: "/home-v3/work",
+        url: "/work",
       },
       {
         title: "Precision Media Buying & Audience Attribution Frameworks",
-        url: "/home-v3/work",
+        url: "/work",
       },
     ],
     contact: [
@@ -208,7 +208,7 @@ export default function NarrativeSectionV3({ isStandalone = false }) {
             </div>
 
             <div className="v3-narrative-cta-wrap">
-              <Link href="/about" className="v3-editorial-cta-link">
+              <Link href="/founder" className="v3-editorial-cta-link">
                 <span className="v3-cta-dash" aria-hidden="true" />
                 <span>EXPLORE OUR PHILOSOPHY</span>
                 <span className="v3-cta-arrow" aria-hidden="true">

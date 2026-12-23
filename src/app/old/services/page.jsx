@@ -156,7 +156,7 @@ export default function Services() {
               <span className="service-id">{service.id}</span>
               <h3>{service.title}</h3>
               <p>{service.desc}</p>
-              <button onClick={() => route.push("/projects")}>
+              <button onClick={() => route.push("/old/projects")}>
                 VIEW PROJECTS →
               </button>
             </div>

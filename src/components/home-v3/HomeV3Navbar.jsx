@@ -3,6 +3,7 @@
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import React, { useState, useEffect } from "react";
+import "./homeV3Chrome.css";
 
 export default function HomeV3Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -48,22 +49,22 @@ export default function HomeV3Navbar() {
       <nav className="v3-nav-desktop" aria-label="Main Navigation">
         <ul className="v3-nav-center">
           <li className="v3-nav-item">
-            <Link href="/home-v3/work" className="v3-nav-link">
+            <Link href="/work" className="v3-nav-link">
               WORK
             </Link>
           </li>
           <li className="v3-nav-item">
-            <Link href="/home-v3/narrative" className="v3-nav-link">
+            <Link href="/narrative" className="v3-nav-link">
               NARRATIVE
             </Link>
           </li>
           <li className="v3-nav-item">
-            <Link href="/home-v3/expertise" className="v3-nav-link">
+            <Link href="/expertise" className="v3-nav-link">
               EXPERTISE
             </Link>
           </li>
           <li className="v3-nav-item">
-            <Link href="/home-v3/brands" className="v3-nav-link">
+            <Link href="/brands" className="v3-nav-link">
               BRANDS
             </Link>
           </li>
@@ -72,7 +73,7 @@ export default function HomeV3Navbar() {
 
       {/* 3. Right: CTA ("— REACH US") */}
       <div className="v3-nav-right">
-        <Link href="/home-v3/connect" className="v3-lets-talk-btn">
+        <Link href="/connect" className="v3-lets-talk-btn">
           <span className="v3-dash-line" aria-hidden="true" />
           <span>REACH US</span>
         </Link>
@@ -105,7 +106,7 @@ export default function HomeV3Navbar() {
           }}
         >
           <Link
-            href="/home-v3/work"
+            href="/work"
             className="v3-nav-link"
             style={{ fontSize: "16px" }}
             onClick={() => setMobileMenuOpen(false)}
@@ -113,7 +114,7 @@ export default function HomeV3Navbar() {
             WORK
           </Link>
           <Link
-            href="/home-v3/narrative"
+            href="/narrative"
             className="v3-nav-link"
             style={{ fontSize: "16px" }}
             onClick={() => setMobileMenuOpen(false)}
@@ -121,7 +122,7 @@ export default function HomeV3Navbar() {
             NARRATIVE
           </Link>
           <Link
-            href="/home-v3/expertise"
+            href="/expertise"
             className="v3-nav-link"
             style={{ fontSize: "16px" }}
             onClick={() => setMobileMenuOpen(false)}
@@ -129,7 +130,7 @@ export default function HomeV3Navbar() {
             EXPERTISE
           </Link>
           <Link
-            href="/home-v3/brands"
+            href="/brands"
             className="v3-nav-link"
             style={{ fontSize: "16px" }}
             onClick={() => setMobileMenuOpen(false)}
@@ -137,7 +138,7 @@ export default function HomeV3Navbar() {
             BRANDS
           </Link>
           <Link
-            href="/home-v3/connect"
+            href="/connect"
             className="v3-lets-talk-btn"
             style={{ fontSize: "16px", marginTop: "16px" }}
             onClick={() => setMobileMenuOpen(false)}

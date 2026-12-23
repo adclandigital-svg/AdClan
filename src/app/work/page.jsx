@@ -141,8 +141,8 @@ function HomeV3WorkContent() {
 
     const url =
       tab === "All"
-        ? "/home-v3/work"
-        : `/home-v3/work?category=${encodeURIComponent(tab)}`;
+        ? "/work"
+        : `/work?category=${encodeURIComponent(tab)}`;
 
     window.history.pushState({}, "", url);
   };

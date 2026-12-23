@@ -481,7 +481,7 @@ export default function OurCraftSectionV3() {
           </div>
 
           <div className="col-12 col-lg-4 text-lg-end">
-            <Link href="/home-v3/work" className="v3-craft-all-link">
+            <Link href="/work" className="v3-craft-all-link">
               <span>EXPLORE FULL ARCHIVE</span>
               <ArrowUpRight size={16} />
             </Link>
@@ -595,7 +595,7 @@ export default function OurCraftSectionV3() {
             ===================================================================== */}
         <div className="row justify-content-center text-center mt-5 pt-3">
           <div className="col-auto">
-            <Link href="/home-v3/work" className="v3-editorial-cta-link">
+            <Link href="/work" className="v3-editorial-cta-link">
               <span className="v3-cta-dash" aria-hidden="true" />
               <span>EXPLORE COMPLETE WORK PORTFOLIO</span>
               <span className="v3-cta-arrow" aria-hidden="true">→</span>

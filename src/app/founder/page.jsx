@@ -27,12 +27,12 @@ export default function HomeV3FounderPage() {
         <div className="container-fluid v3-section-container px-3 px-md-5 px-xl-5 py-5">
           <div className="d-flex align-items-center gap-3 mb-4">
             <Link
-              href="/home-v3"
+              href="/"
               className="d-inline-flex align-items-center gap-2 text-decoration-none text-muted"
               style={{ fontFamily: "Raleway, sans-serif", fontSize: "12px", fontWeight: "700", letterSpacing: "0.14em" }}
             >
               <ArrowLeft size={14} />
-              <span>BACK TO HOME-V3</span>
+              <span>BACK TO HOME</span>
             </Link>
           </div>
 

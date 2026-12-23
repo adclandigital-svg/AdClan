@@ -147,7 +147,7 @@ export default function BrandsSectionV3({ isStandalone = false }) {
             </div>
 
             <div className="col-12 col-md-4 text-start text-md-end">
-              <Link href="/home-v3/connect" className="v3-brands-top-btn">
+              <Link href="/connect" className="v3-brands-top-btn">
                 <span>BECOME A PARTNER</span>
                 <div className="v3-btn-arrow-wrap">
                   <ArrowUpRight size={15} />

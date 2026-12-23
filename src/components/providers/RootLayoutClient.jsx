@@ -45,6 +45,8 @@ import { usePathname } from "next/navigation";
 import LenisProvider from "@/components/providers/LenisProvider";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import HomeV3Navbar from "@/components/home-v3/HomeV3Navbar";
+import HomeV3Footer from "@/components/home-v3/HomeV3Footer";
 import GsapErrorHandler from "@/components/GsapErrorHandler";
 import LoadingScreen from "@/components/home/loading/LoadingScreen";
 import dynamic from "next/dynamic";
@@ -53,11 +55,25 @@ const GTM = dynamic(() => import("@/components/layout/GTM"), {
 });
 import InstallPWA from "@/components/layout/InstallPWA";
 
+const V3_OWN_CHROME_PREFIXES = [
+  "/work",
+  "/narrative",
+  "/expertise",
+  "/brands",
+  "/connect",
+  "/founder",
+  "/pillars",
+];
+
 export default function RootLayoutClient({ children }) {
   const [showLoader, setShowLoader] = useState(false);
   const pathname = usePathname();
-  const isPortfolio = pathname.startsWith("/portfolio");
-  const isHomeV3 = pathname?.startsWith("/home-v3");
+  const isOldSite = pathname === "/old" || pathname?.startsWith("/old/");
+  const isV3OwnChromePage =
+    pathname === "/" ||
+    V3_OWN_CHROME_PREFIXES.some(
+      (prefix) => pathname === prefix || pathname?.startsWith(`${prefix}/`),
+    );
 
   useEffect(() => {
     if (
@@ -81,8 +97,7 @@ export default function RootLayoutClient({ children }) {
   }, []);
 
   useEffect(() => {
-    // ✅ Only run on homepage
-    if (pathname != "/") {
+    if (pathname !== "/old") {
       showLoader && setShowLoader(false);
       sessionStorage.setItem("hasLoaded", "true");
       return;
@@ -96,21 +111,22 @@ export default function RootLayoutClient({ children }) {
         sessionStorage.setItem("hasLoaded", "true");
       }, 2500);
     }
-  }, [pathname]);
+  }, [pathname, showLoader]);
 
   return (
     <>
-      {/* ✅ Show only on homepage */}
-      {pathname === "/" && showLoader && <LoadingScreen />}
+      {pathname === "/old" && showLoader && <LoadingScreen />}
 
-      {/* {!isPortfolio && <InstallPWA />} */}
-      {!isHomeV3 && <InstallPWA />}
+      {isOldSite && <InstallPWA />}
 
       <GsapErrorHandler />
       <LenisProvider>
-        {!isHomeV3 && <Navbar />}
+        {isOldSite ? <Navbar /> : !isV3OwnChromePage && <HomeV3Navbar />}
+        {!isOldSite && !isV3OwnChromePage && (
+          <div className="v3-global-header-spacer" aria-hidden="true" />
+        )}
         {children}
-        {!isHomeV3 && <Footer />}
+        {isOldSite ? <Footer /> : !isV3OwnChromePage && <HomeV3Footer />}
       </LenisProvider>
       <GTM />
     </>

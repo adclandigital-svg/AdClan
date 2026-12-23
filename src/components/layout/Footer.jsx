@@ -43,17 +43,17 @@ export default function Footer() {
             <h3 className="footer-title">Explore Adclan</h3>
             <ul className="footer-links">
               <li>
-                <Link href="/about">Narrative</Link>
+                <Link href="/old/about">Narrative</Link>
               </li>
               <li>
-                <Link href="/services">Expertise</Link>
+                <Link href="/old/services">Expertise</Link>
               </li>
               <li>
-                <Link href="/projects">Work</Link>
+                <Link href="/old/projects">Work</Link>
               </li>
 
               <li>
-                <Link href="/clients">Brands</Link>
+                <Link href="/old/clients">Brands</Link>
               </li>
               <li>
                 <Link href="/press">Our Media Presence</Link>
@@ -90,7 +90,7 @@ export default function Footer() {
                 <Link href="/career">Work With Adclan</Link>
               </li>
               <li>
-                <Link href="/contact">Reach us</Link>
+                <Link href="/old/contact">Reach us</Link>
               </li>
               <li>
                 <Link href="/privacy-policy">Privacy Policy</Link>

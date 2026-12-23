@@ -104,9 +104,16 @@ const nextConfig = {
   /** REDIRECTS */
   async redirects() {
     return [
-      { source: "/careers", destination: "/contact", permanent: true },
-      { source: "/service", destination: "/services", permanent: true },
-      { source: "/work", destination: "/projects", permanent: true },
+      { source: "/careers", destination: "/connect", permanent: true },
+      { source: "/service", destination: "/expertise", permanent: true },
+      { source: "/home-v3", destination: "/", permanent: true },
+      { source: "/home-v3/:path*", destination: "/:path*", permanent: true },
+      { source: "/home-old", destination: "/old", permanent: true },
+      { source: "/home-old/:path*", destination: "/old/:path*", permanent: true },
+      { source: "/about", destination: "/narrative", permanent: true },
+      { source: "/services", destination: "/expertise", permanent: true },
+      { source: "/clients", destination: "/brands", permanent: true },
+      { source: "/contact", destination: "/connect", permanent: true },
       { source: "/tag/:slug*", destination: "/blogs", permanent: true },
       { source: "/category/:slug*", destination: "/blogs", permanent: true },
       { source: "/author/:slug*", destination: "/blogs", permanent: true },

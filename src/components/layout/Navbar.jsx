@@ -14,10 +14,10 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   const nav = [
-    { name: "Narrative", href: "/about" },
-    { name: "Expertise", href: "/services" },
-    { name: "Work", href: "/projects" },
-    { name: "Brands", href: "/clients" },
+    { name: "Narrative", href: "/old/about" },
+    { name: "Expertise", href: "/old/services" },
+    { name: "Work", href: "/old/projects" },
+    { name: "Brands", href: "/old/clients" },
   ];
 
   const socials = [
@@ -41,7 +41,7 @@ export default function Navbar() {
         <div className="nav-inner">
           {/* LOGO */}
           <div className="brand">
-            <Link href="/" className="brand-name">
+            <Link href="/old" className="brand-name">
               {/* <img src="/adclan-logo-1.png" alt="adclan" loading="lazy" width={160} height={40} /> */}
               <img src="/adclan-logo-1.png" alt="adclan" />
             </Link>
@@ -57,7 +57,7 @@ export default function Navbar() {
               </li>
             ))}
             <li>
-              <Link href="/contact" className="nav-link">
+              <Link href="/old/contact" className="nav-link">
                 Reach us
               </Link>
             </li>
@@ -99,7 +99,7 @@ export default function Navbar() {
             ))}
             <li>
               <Link
-                href="/contact"
+                href="/old/contact"
                 className="nav-link mobile"
                 onClick={() => setOpen(false)}
               >

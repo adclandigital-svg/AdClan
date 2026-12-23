@@ -35,11 +35,14 @@ export default function ReachUsSectionV3({ isStandalone = false }) {
 
               <div>
                 <div className="v3-reach-actions-block">
-                  <Link href="/contact" className="v3-reach-signature-btn">
+                  <a
+                    href="mailto:info@adclan.in?subject=Strategic%20Consultation"
+                    className="v3-reach-signature-btn"
+                  >
                     <span className="v3-cta-dash" aria-hidden="true" />
                     <span>SCHEDULE STRATEGIC CONSULTATION</span>
                     <span className="v3-cta-arrow" aria-hidden="true">→</span>
-                  </Link>
+                  </a>
 
                   <a
                     href="/adclan-portfolio-compressed.pdf"
