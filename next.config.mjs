@@ -193,6 +193,9 @@ const nextConfig = {
 
   /** HEADERS */
   async headers() {
+    if (process.env.NODE_ENV === "development") {
+      return [];
+    }
     return [
       {
         source: "/:path*.(png|jpg|jpeg|gif|svg|webp|avif)",
@@ -204,6 +207,18 @@ const nextConfig = {
         ],
       },
     ];
+  },
+
+  /** Ensure reliable file watching & HMR on Windows in dev mode */
+  webpack(config, { dev }) {
+    if (dev) {
+      config.watchOptions = {
+        poll: 1000,
+        aggregateTimeout: 200,
+        ignored: ["**/node_modules/**", "**/.next/**"],
+      };
+    }
+    return config;
   },
 
   /** ⚡ Optional: silence Turbopack warning (empty config) */

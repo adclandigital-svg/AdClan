@@ -1,5 +1,27 @@
 export const blogListData = [
   {
+    id: 40,
+    title: "How to Improve Google Ads Quality Score: Expert Strategies",
+    category: "Blog",
+    desc: "Learn proven tactics to boost your Google Ads quality score, lower costs, and increase visibility. Actionable tips from digital marketing specialists.",
+    author: "Adclan Media",
+    date: "December 23, 2026",
+    readTime: "7 min read",
+    img: "/blog/how-to-improve-google-ads-quality-score.webp",
+    link: "/blogs/how-to-improve-google-ads-quality-score",
+  },
+  {
+    id: 39,
+    title: "How to Get More Customer Calls Through Local SEO",
+    category: "Blog",
+    desc: "Discover how local SEO for customer calls improves visibility, attracts nearby customers, and generates quality phone leads.",
+    author: "Adclan Media",
+    date: "December 23, 2026",
+    readTime: "9 min read",
+    img: "/blog/how-to-get-more-customer-calls-through-local-seo.webp",
+    link: "/blogs/how-to-get-more-customer-calls-through-local-seo",
+  },
+  {
     id: 38,
     title: "How to Rank a Website on Google Without Paid Ads (2027 Guide)",
     category: "Blog",
@@ -7,7 +29,7 @@ export const blogListData = [
     author: "Adclan Media",
     date: "December 2026",
     readTime: "8 min read",
-    img: "/blog/how-to-improve-website-rankings-without-paid-advertising-in-2027.webp",
+    img: "/blog/how-to-create-high-converting-google-search-ads-for-indian-businesses.webp",
     link: "/blogs/how-to-improve-website-rankings-without-paid-advertising-in-2027",
   },
   {

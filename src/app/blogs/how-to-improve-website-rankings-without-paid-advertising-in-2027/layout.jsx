@@ -21,7 +21,7 @@ export const metadata = {
     siteName: "Adclan",
     images: [
       {
-        url: "/blog/how-to-improve-website-rankings-without-paid-advertising-in-2027.webp",
+        url: "/blog/how-to-create-high-converting-google-search-ads-for-indian-businesses.webp",
         width: 1200,
         height: 630,
         alt: "How to Rank a Website on Google Without Paid Ads (2027 Guide)",
