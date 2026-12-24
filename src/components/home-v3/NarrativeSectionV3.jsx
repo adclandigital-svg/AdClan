@@ -37,14 +37,16 @@ const LEADERSHIP_TEAM = [
     id: "sapna-shukla",
     firstName: "Sapna",
     lastName: "Shukla",
-    role: "Chief Operation Officer",
-    roleLines: ["Chief Operation", "Officer"],
+    role: "Chief Operating Officer (COO) | AdClan",
+    roleLines: ["Chief Operating", "Officer (COO)"],
     location: "New Delhi Headquarters",
     image: "/about/sapna.webp",
     bio: [
-      "Sapna Shukla serves as Chief Operation Officer at AdClan, overseeing end-to-end agency operations, cross-functional delivery, and client servicing excellence across brand design, commercial production, and multi-channel campaigns.",
-      "With extensive experience streamlining high-velocity creative and media workflows, Sapna ensures every engagement moves seamlessly from strategic blueprint to flawless execution while upholding AdClan's benchmark quality standards.",
-      "She partners closely with leadership and delivery teams to scale operational capabilities, optimize resource orchestration, and foster long-term client partnerships across diverse industry verticals.",
+      "Sapna Shukla leads AdClan's overall agency operations, overseeing cross-functional teams, client servicing, and the seamless execution of creative, branding, and multi-channel marketing campaigns.",
+      { heading: "Vision & Leadership" },
+      "Sapna envisions positioning AdClan among the leading names in the advertising and integrated marketing industry through innovation, creative excellence, and strong client partnerships.",
+      "With an approachable, supportive, and collaborative leadership style, she believes in empowering people, encouraging fresh ideas, and building a motivated team where everyone grows together.",
+      "She is committed to operational excellence, continuous improvement, and creating lasting value for both clients and the organization.",
     ],
     press: [
       {
@@ -411,9 +413,15 @@ export default function NarrativeSectionV3({ isStandalone = false }) {
                   data-lenis-prevent
                   onWheel={(e) => e.stopPropagation()}
                 >
-                  {activeLeader.bio.map((paragraph, i) => (
-                    <p key={i}>{paragraph}</p>
-                  ))}
+                  {activeLeader.bio.map((paragraph, i) =>
+                    typeof paragraph === "string" ? (
+                      <p key={i}>{paragraph}</p>
+                    ) : (
+                      <h5 key={i} className="mt-3 mb-2 fw-bold">
+                        {paragraph.heading}
+                      </h5>
+                    ),
+                  )}
                 </div>
 
                 {/* Column 3: Recent Press & Contact */}
