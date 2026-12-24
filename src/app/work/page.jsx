@@ -30,8 +30,8 @@ const CATEGORY_ORDER = [
   "FMCG Branding & Packaging",
   "Video Production",
   "Influencer's Video",
-  "Digital & Creatives",
-  "Radio Jingles",
+  "Print Campaign & Creatives",
+  "Radio Campaign",
   "Website Development",
 ];
 
@@ -313,12 +313,12 @@ function HomeV3WorkContent() {
             </div>
 
             {/* Showing Count */}
-            <div className="v3-work-counter-badge">
+            {/* <div className="v3-work-counter-badge">
               <Sparkles size={12} />
               <span>
                 SHOWING {visibleProjects.length} OF {filteredProjects.length} WORKS
               </span>
-            </div>
+            </div> */}
           </div>
 
           {/* =================================================================

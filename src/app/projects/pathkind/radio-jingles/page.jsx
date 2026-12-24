@@ -101,7 +101,7 @@ export default function PathkindRadioPage() {
   return (
     <>
       <div className="vm-hero">
-        <h1>Pathkind Labs – Radio Jingle Campaign</h1>
+        <h1>Pathkind Labs – Radio Campaign</h1>
 
         <p className="vm-hero-desc">
           We produced a 20-second radio campaign for Pathkind Labs focused on

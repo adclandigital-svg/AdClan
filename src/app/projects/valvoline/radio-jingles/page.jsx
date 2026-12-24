@@ -131,7 +131,7 @@ export default function ValvolineRadioPage() {
   return (
     <>
       <div className="vm-hero">
-        <h1>Valvoline – Radio Jingle &amp; Sponsorship Campaign</h1>
+        <h1>Valvoline – Radio Campaign &amp; Sponsorship</h1>
 
         <p className="vm-hero-desc">
           We executed a multi-format radio campaign for Valvoline combining

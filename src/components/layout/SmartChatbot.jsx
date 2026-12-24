@@ -452,7 +452,7 @@ const intents = [
     suggestions: [
       "TV Commercial Production",
       "Product Photography",
-      "Radio Jingle",
+      "Radio Campaign",
       "3D Rendering",
       "Print Collateral",
     ],
@@ -473,7 +473,7 @@ const intents = [
   {
     keys: ["voice over", "voice artist", "dubbing", "radio jingle"],
     reply:
-      "We have access to a vast library of voice-over artists across Indian languages—Hindi, English, regional. From deep baritone for corporate films to energetic youthful voices for radio, we match the perfect voice to your brand persona. We also compose original radio jingles. Need a voice sample?",
+      "We have access to a vast library of voice-over artists across Indian languages—Hindi, English, regional. From deep baritone for corporate films to energetic youthful voices for radio, we match the perfect voice to your brand persona. We also compose original radio campaigns. Need a voice sample?",
     collect: true,
   },
 
@@ -1049,7 +1049,7 @@ const intents = [
       "i have a question",
     ],
     reply:
-      "I'm your Adclan AI assistant, and I'm here to help you navigate everything we do. Based on [adclan.in](https://adclan.in), here’s exactly what I can assist you with:\n\n🎯 **BRAND & STRATEGY**\n• Brand Strategy (Birth-to-Launch Roadmap)\n• Creative Strategy & Campaign Positioning\n• Competitor & Market Analysis\n\n📺 **MEDIA**\n• Media Strategy (Print, TV, Radio, Outdoor, Digital)\n• Media Buying (Best ROI, Volume Negotiation)\n• OTT Marketing (Disney+Hotstar, YouTube TV, JioCinema)\n\n🎬 **PRODUCTION**\n• TV Commercials & Ad Films\n• Radio Jingles & Audio Production\n• Photography & 3D Rendering\n• Print Production\n\n🎪 **BTL & EVENTS**\n• Brand Activations & Roadshows\n• Mall & College Activations\n• Direct Marketing & Sampling\n\n📱 **DIGITAL**\n• Website Development\n• SEO & Social Media\n• PPC & Performance Ads\n• Content Creation\n\n🤝 **ABOUT ADCLAN**\n• Our 'Listen More, Speak Less' Philosophy\n• Team & Clients (Kidsmate, Galaxy Group, Ace Hanei)\n• Knowledge Center & Insights\n• Contact & Consultation Booking\n\n**Just type whatever you need help with**—for example: 'Tell me about OTT marketing', 'I need a media buying quote', 'Shweta Tiwari campaign', or 'Book a consultation'—and I'll guide you!",
+      "I'm your Adclan AI assistant, and I'm here to help you navigate everything we do. Based on [adclan.in](https://adclan.in), here’s exactly what I can assist you with:\n\n🎯 **BRAND & STRATEGY**\n• Brand Strategy (Birth-to-Launch Roadmap)\n• Creative Strategy & Campaign Positioning\n• Competitor & Market Analysis\n\n📺 **MEDIA**\n• Media Strategy (Print, TV, Radio, Outdoor, Digital)\n• Media Buying (Best ROI, Volume Negotiation)\n• OTT Marketing (Disney+Hotstar, YouTube TV, JioCinema)\n\n🎬 **PRODUCTION**\n• TV Commercials & Ad Films\n• Radio Campaign & Audio Production\n• Photography & 3D Rendering\n• Print Production\n\n🎪 **BTL & EVENTS**\n• Brand Activations & Roadshows\n• Mall & College Activations\n• Direct Marketing & Sampling\n\n📱 **DIGITAL**\n• Website Development\n• SEO & Social Media\n• PPC & Performance Ads\n• Content Creation\n\n🤝 **ABOUT ADCLAN**\n• Our 'Listen More, Speak Less' Philosophy\n• Team & Clients (Kidsmate, Galaxy Group, Ace Hanei)\n• Knowledge Center & Insights\n• Contact & Consultation Booking\n\n**Just type whatever you need help with**—for example: 'Tell me about OTT marketing', 'I need a media buying quote', 'Shweta Tiwari campaign', or 'Book a consultation'—and I'll guide you!",
     sentiment: "helpful",
     collect: false,
   },

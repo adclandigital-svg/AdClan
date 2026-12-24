@@ -6,7 +6,7 @@ import "./work.css";
 export default function AnytimeFitnessProjectPage() {
   const works = [
     {
-      title: "Radio Jingles",
+      title: "Radio Campaign",
       desc: "High-energy 10-second FM radio spots engineered for peak metro commute recall and club membership inquiries.",
       icon: "🎧",
       link: "/projects/anytime-fitness/radio-jingles",
@@ -28,7 +28,7 @@ export default function AnytimeFitnessProjectPage() {
         <h1>Anytime Fitness</h1>
 
         <p className="hero-sub">
-          We crafted a crisp, high-frequency radio jingle campaign for Anytime
+          We crafted a crisp, high-frequency radio campaign for Anytime
           Fitness to drive top-of-mind brand recall and membership sign-ups
           across urban commute hours.
         </p>

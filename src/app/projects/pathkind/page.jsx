@@ -6,7 +6,7 @@ import "./work.css";
 export default function PathkindProjectPage() {
   const works = [
     {
-      title: "Radio Jingles",
+      title: "Radio Campaign",
       desc: "Trusted 20-second healthcare radio spots promoting preventive diagnostic packages and convenient home sample collection.",
       icon: "🎧",
       link: "/projects/pathkind/radio-jingles",

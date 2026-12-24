@@ -6,7 +6,7 @@ import "./work.css";
 export default function ValvolineProjectPage() {
   const works = [
     {
-      title: "Radio Jingles & Tags",
+      title: "Radio Campaign & Tags",
       desc: "Multi-format FM radio spots, hourly time-check tags, and drive-time traffic integrations targeting motorists on the move.",
       icon: "🎧",
       link: "/projects/valvoline/radio-jingles",

@@ -12,7 +12,7 @@ export default function ProjectPage() {
       link: "/projects/smile-train/video-production",
     },
     {
-      title: "Radio Jingles",
+      title: "Radio Campaign",
       desc: "Meaningful radio campaigns and awareness jingles designed to spread Smile Train’s message with emotional audience connection.",
       icon: "🎧",
       link: "/projects/smile-train/radio-jingles",

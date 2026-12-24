@@ -87,7 +87,7 @@ const CASE_STUDIES = [
     image: "/case-studies/artboard-5.webp",
     link: "/case-studies/5-radio-ads-strategies-for-buisness-growth",
     excerpt:
-      "Engineered high-recall signature radio jingles, prime-drive time sponsorships, and multi-station frequency planning driving instant inquiries.",
+      "Engineered high-recall signature radio campaign, prime-drive time sponsorships, and multi-station frequency planning driving instant inquiries.",
   },
   {
     id: "cs-digital-growth",

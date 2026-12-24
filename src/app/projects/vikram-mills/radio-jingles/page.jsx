@@ -35,7 +35,7 @@ const reels = [
     subtitle: "Seasonal promotional campaign",
     audio: "https://www.adclan.in/projects/radio/Teaser-Spot-ACE.mp3",
     description:
-      "Festive radio jingle designed to increase emotional engagement.",
+      "Festive radio campaign designed to increase emotional engagement.",
     platform: "FM + Seasonal Ads",
     reach: "Regional + National",
     impact: "High Engagement Spike",
@@ -153,7 +153,7 @@ export default function VikramMillsHero() {
     <>
       {/* ================= HERO ================= */}
       <div className="vm-hero">
-        <h1>Vikram Mills – Radio Jingle Campaign</h1>
+        <h1>Vikram Mills – Radio Campaign</h1>
 
         <p className="vm-hero-desc">
           A high-impact audio branding campaign crafted for Vikram Mills,

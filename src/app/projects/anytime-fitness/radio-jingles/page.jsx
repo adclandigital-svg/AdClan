@@ -101,7 +101,7 @@ export default function AnytimeFitnessRadioPage() {
   return (
     <>
       <div className="vm-hero">
-        <h1>Anytime Fitness – Radio Jingle Campaign</h1>
+        <h1>Anytime Fitness – Radio Campaign</h1>
 
         <p className="vm-hero-desc">
           We created a crisp 10-second radio spot for Anytime Fitness designed

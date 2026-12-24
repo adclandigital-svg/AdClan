@@ -25,8 +25,8 @@ const CATEGORY_ORDER = [
   "FMCG Branding & Packaging",
   "Video Production",
   "Influencer's Video",
-  "Digital & Creatives",
-  "Radio Jingles",
+  "Print Campaign & Creatives",
+  "Radio Campaign",
   "Website Development",
 ];
 

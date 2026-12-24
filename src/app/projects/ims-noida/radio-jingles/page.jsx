@@ -153,10 +153,10 @@ export default function VikramMillsHero() {
     <>
       {/* ================= HERO ================= */}
       <div className="vm-hero">
-        <h1>IMS Noida – Radio Jingle Campaign</h1>
+        <h1>IMS Noida – Radio Campaign</h1>
 
         <p className="vm-hero-desc">
-          We executed a performance-driven radio jingle campaign for IMS Noida,
+          We executed a performance-driven radio campaign for IMS Noida,
           designed to increase student awareness, strengthen brand recall, and
           drive admissions through strategic audio storytelling and
           high-frequency radio exposure.

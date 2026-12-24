@@ -218,10 +218,10 @@ export default function VikramMillsHero() {
     <>
       {/* ================= HERO ================= */}
       <div className="vm-hero">
-        <h1>Hyundai – Radio Jingle Campaign</h1>
+        <h1>Hyundai – Radio Campaign</h1>
 
         <p className="vm-hero-desc">
-          We executed a performance-driven radio jingle campaign for Hyundai,
+          We executed a performance-driven radio campaign for Hyundai,
           designed to strengthen brand recall, enhance awareness, and drive
           customer engagement through strategic audio storytelling and
           high-frequency radio exposure across metro and regional markets.

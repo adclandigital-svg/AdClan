@@ -12,7 +12,7 @@ export const PROJECTS = [
   {
     slug: "kb-westwalk",
     title: "KB West Walk",
-    category: ["Branding", "Digital & Creatives"],
+    category: ["Branding", "Print Campaign & Creatives"],
     year: "2026",
     client: "KB West Walk",
     src: "/client-logo/adclan-logo-32.png",
@@ -22,7 +22,7 @@ export const PROJECTS = [
   {
     slug: "elmas-group",
     title: "Elmas Group",
-    category: ["Branding", "Website Development", "Digital & Creatives"],
+    category: ["Branding", "Website Development", "Print Campaign & Creatives"],
     year: "2024",
     client: "Elmas Group",
     src: "/new-clients/3.webp",
@@ -39,8 +39,8 @@ export const PROJECTS = [
       "FMCG Branding & Packaging",
       "Video Production",
       "Influencer's Video",
-      "Digital & Creatives",
-      "Radio Jingles",
+      "Print Campaign & Creatives",
+      "Radio Campaign",
       "Website Development",
     ],
     src: "/client-logo/adclan-logo-4.png",
@@ -113,7 +113,7 @@ export const PROJECTS = [
   {
     slug: "tirupati",
     title: "TIRUPATI",
-    category: ["Digital & Creatives"],
+    category: ["Print Campaign & Creatives"],
     updatedAt: "2026-02-15",
     year: "2024",
     client: "TIRUPATI",
@@ -132,7 +132,7 @@ export const PROJECTS = [
   {
     slug: "agropure",
     title: "AGROPURE",
-    category: ["Digital & Creatives"],
+    category: ["Print Campaign & Creatives"],
     updatedAt: "2026-02-15",
     year: "2024",
     client: "AGROPURE",
@@ -151,7 +151,7 @@ export const PROJECTS = [
   {
     slug: "india_gate/creatives",
     title: "INDIA GATE",
-    category: ["Digital & Creatives"],
+    category: ["Print Campaign & Creatives"],
     year: "2024",
     client: "INDIA GATE",
     updatedAt: "2026-02-15",
@@ -161,7 +161,7 @@ export const PROJECTS = [
   {
     slug: "kayna",
     title: "KAYNA",
-    category: ["Digital & Creatives"],
+    category: ["Print Campaign & Creatives"],
     year: "2024",
     client: "KAYNA",
     src: "/projects/logo/kayna.png",
@@ -190,7 +190,7 @@ export const PROJECTS = [
   {
     slug: "ace/radio-jingles",
     title: "ACE",
-    category: ["Radio Jingles"],
+    category: ["Radio Campaign"],
     year: "2024",
     client: "ACE",
     src: "/projects/ace/logo.png",
@@ -200,7 +200,7 @@ export const PROJECTS = [
   {
     slug: "ramji-sons/radio-jingles",
     title: "Ramjisons",
-    category: ["Radio Jingles"],
+    category: ["Radio Campaign"],
     year: "2024",
     client: "Ramjisons",
     src: "/client-logo/adclan-logo-14.png",
@@ -210,7 +210,7 @@ export const PROJECTS = [
   {
     slug: "smile-train",
     title: "Smile train India",
-    category: ["Radio Jingles"],
+    category: ["Radio Campaign"],
     year: "2024",
     client: "Smile train India",
     src: "/client-logo/adclan-logo-1.png",
@@ -220,7 +220,7 @@ export const PROJECTS = [
   {
     slug: "clear-dekho/radio-jingles",
     title: "Clear Dekho",
-    category: ["Radio Jingles"],
+    category: ["Radio Campaign"],
     year: "2024",
     client: "Clear Dekho",
     src: "/client-logo/adclan-logo-8.png",
@@ -230,7 +230,7 @@ export const PROJECTS = [
   {
     slug: "aggarwal",
     title: "Aaggarwal Namkeen Website",
-    category: ["Website Development","Digital & Creatives",],
+    category: ["Website Development","Print Campaign & Creatives",],
     updatedAt: "2026-03-26",
     year: "2025",
     client: "Aaggarwal Namkeen",
@@ -273,7 +273,7 @@ export const PROJECTS = [
   {
     slug: "ims-noida",
     title: "IMS Noida Campaign",
-    category: ["Branding","Radio Jingles"],
+    category: ["Branding","Radio Campaign"],
     updatedAt: "2026-03-26",
     year: "2025",
     client: "IMS Noida",
@@ -283,7 +283,7 @@ export const PROJECTS = [
   {
     slug: "hyundai",
     title: "Hyundai Radio Campaign",
-    category: ["Branding","Radio Jingles"],
+    category: ["Branding","Radio Campaign"],
     updatedAt: "2026-03-26",
     year: "2025",
     client: "Hyundai",
@@ -293,7 +293,7 @@ export const PROJECTS = [
   {
     slug: "anytime-fitness",
     title: "Anytime Fitness Radio Campaign",
-    category: ["Radio Jingles"],
+    category: ["Radio Campaign"],
     updatedAt: "2026-12-09",
     year: "2026",
     client: "Anytime Fitness",
@@ -303,7 +303,7 @@ export const PROJECTS = [
   {
     slug: "pathkind",
     title: "Pathkind Labs Radio Campaign",
-    category: ["Radio Jingles"],
+    category: ["Radio Campaign"],
     updatedAt: "2026-12-09",
     year: "2026",
     client: "Pathkind Labs",
@@ -313,7 +313,7 @@ export const PROJECTS = [
   {
     slug: "valvoline",
     title: "Valvoline Radio Campaign",
-    category: ["Radio Jingles"],
+    category: ["Radio Campaign"],
     updatedAt: "2026-12-09",
     year: "2026",
     client: "Valvoline",
@@ -323,7 +323,7 @@ export const PROJECTS = [
   {
     slug: "ashiana-amaya",
     title: "Ashiana Amaya Creatives",
-    category: ["Digital & Creatives"],
+    category: ["Print Campaign & Creatives"],
     updatedAt: "2026-12-09",
     year: "2026",
     client: "Ashiana Amaya",
@@ -333,7 +333,7 @@ export const PROJECTS = [
   {
     slug: "astrosage",
     title: "Astrosage Print & Media",
-    category: ["Branding", "Digital & Creatives"],
+    category: ["Print Campaign & Creatives"],
     updatedAt: "2026-12-09",
     year: "2026",
     client: "Astrosage",

@@ -435,7 +435,7 @@ export default function PerformanceMarketingPage() {
         <p>
           <b>Q: What's the average campaign duration for seeing results?</b>
           <br />
-          A: Typically 3–6 months. For our Hyundai radio jingles campaign,
+          A: Typically 3–6 months. For our Hyundai radio campaign,
           dealership inquiries grew by 120% after 4 months of:
         </p>
 

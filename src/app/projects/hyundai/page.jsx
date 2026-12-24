@@ -6,7 +6,7 @@ import Link from "next/link";
 export default function ProjectPage() {
   const works = [
     {
-      title: "Radio Jingles",
+      title: "Radio Campaign",
       desc: "Catchy audio branding and radio ads crafted for maximum recall.",
       icon: "🎧",
       link: "/projects/hyundai/radio-jingles",

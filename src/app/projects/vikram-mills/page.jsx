@@ -42,7 +42,7 @@ export default function ProjectPage() {
       link: "/projects/vikram-mills/creatives",
     },
     {
-      title: "Radio Jingles",
+      title: "Radio Campaign",
       desc: "Catchy audio branding and radio ads crafted for maximum recall.",
       icon: "🎧",
       link: "/projects/vikram-mills/radio-jingles",

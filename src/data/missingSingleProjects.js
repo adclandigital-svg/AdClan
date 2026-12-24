@@ -20,10 +20,10 @@ export const MISSING_SINGLE_PROJECTS = {
     title: "Ramji Sons",
     image: "/projects/our-craft/ramji-sons.webp",
     description:
-      "Artisanal Wedding Couture Collection — integrated radio jingles, social media, and design storytelling for a heritage ethnicwear brand.",
+      "Artisanal Wedding Couture Collection — integrated radio campaign, social media, and design storytelling for a heritage ethnicwear brand.",
     works: [
       {
-        title: "Radio Jingles",
+        title: "Radio Campaign",
         desc: "Memorable audio jingles and broadcast spots for festive and bridal seasons.",
         icon: "🎧",
         link: "/projects/ramji-sons/radio-jingles",
@@ -35,10 +35,10 @@ export const MISSING_SINGLE_PROJECTS = {
     title: "ACE Group",
     image: "/projects/our-craft/ace-group.webp",
     description:
-      "ACE Han'ei Palatial Residences — multi-channel real estate launch spanning radio jingles and high-impact digital advertising.",
+      "ACE Han'ei Palatial Residences — multi-channel real estate launch spanning radio campaign and high-impact digital advertising.",
     works: [
       {
-        title: "Radio Jingles",
+        title: "Radio Campaign",
         desc: "High-recall radio spots and audio campaigns for ACE Group.",
         icon: "🎧",
         link: "/projects/ace/radio-jingles",

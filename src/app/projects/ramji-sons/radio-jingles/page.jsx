@@ -19,14 +19,14 @@ const reels = [
   {
     id: 1,
 
-    title: "Ramji Sons – Radio Jingle Campaign",
+    title: "Ramji Sons – Radio Campaign",
 
     subtitle: "Jewellery Brand Audio Promotion",
 
     audio: "/projects/ramjisons/Ramjisons.mp3",
 
     description:
-      "A professionally produced radio jingle campaign developed for Ramji Sons to strengthen jewellery brand recognition and audience engagement through memorable audio branding, emotional storytelling, and high-frequency FM radio promotions.",
+      "A professionally produced radio campaign developed for Ramji Sons to strengthen jewellery brand recognition and audience engagement through memorable audio branding, emotional storytelling, and high-frequency FM radio promotions.",
 
     platform: "FM Radio & Audio Advertising",
 
@@ -158,10 +158,10 @@ export default function AceRunRadioCampaign() {
       {/* ================= HERO ================= */}
 
       <div className="vm-hero">
-        <h1>Ramji Sons – Radio Jingle Campaign</h1>
+        <h1>Ramji Sons – Radio Campaign</h1>
 
         <p className="vm-hero-desc">
-          We created a premium radio jingle campaign for Ramji Sons focused on
+          We created a premium radio campaign for Ramji Sons focused on
           improving jewellery brand visibility, strengthening customer recall,
           and creating emotional audience engagement through impactful audio
           storytelling and FM radio advertising.

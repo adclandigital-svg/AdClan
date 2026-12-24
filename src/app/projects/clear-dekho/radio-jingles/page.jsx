@@ -37,8 +37,8 @@ const reels = [
     subtitle: "Short Retail Promo",
     audio: "/projects/clear_dekho/Cleardekho-New-retail.mp3",
     description:
-      "A crisp 15-second Hindi radio jingle promoting Clear Dekho stores. It highlights trendy, cool, and affordable glasses & sunglasses with a strong call-to-action to visit the store.",
-    platform: "FM Radio Jingle",
+      "A crisp 15-second Hindi radio campaign promoting Clear Dekho stores. It highlights trendy, cool, and affordable glasses & sunglasses with a strong call-to-action to visit the store.",
+    platform: "FM Radio Campaign",
     reach: "Pan-India Retail Audience",
     impact: "High Recall & Store Footfall",
     duration: "15.6 Seconds Jingle",

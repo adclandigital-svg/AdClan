@@ -42,7 +42,7 @@ export default function ProjectPage() {
     //   link: "/projects/vikram-mills/creatives",
     // },
     {
-      title: "Radio Jingles",
+      title: "Radio Campaign",
       desc: "Catchy audio branding and radio ads crafted for maximum recall.",
       icon: "🎧",
       link: "/projects/ims-noida/radio-jingles",
@@ -63,12 +63,12 @@ export default function ProjectPage() {
 
       {/* HERO */}
       <div className="project-hero1">
-        <div className="hero-badge">Radio Jingle Campaign</div>
+        <div className="hero-badge">Radio Campaign</div>
 
         <h1>IMS Noida</h1>
 
         <p className="hero-sub">
-          We crafted a high-impact radio jingle campaign for IMS Noida, focused
+          We crafted a high-impact radio campaign for IMS Noida, focused
           on boosting brand recall, increasing student engagement, and
           strengthening regional awareness through strategic audio storytelling
           and high-frequency radio placements.

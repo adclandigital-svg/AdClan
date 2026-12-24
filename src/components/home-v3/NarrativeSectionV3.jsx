@@ -157,9 +157,9 @@ export default function NarrativeSectionV3({ isStandalone = false }) {
                 className="v3-narrative-studio-img"
                 loading="lazy"
               />
-              <div className="v3-image-corner-tag">
+              {/* <div className="v3-image-corner-tag">
                 <span>NEW DELHI ATELIER • EST. 2018</span>
-              </div>
+              </div> */}
             </div>
 
             {/* Micro-metrics with clean Bootstrap col-4 distribution */}

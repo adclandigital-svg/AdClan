@@ -9,7 +9,7 @@ export default function AdclanMarketingAgencyDelhiPage() {
       title="Adclan Media – The Marketing Agency You Were Looking For in Delhi NCR"
       subtitle="Full-Funnel Strategy, Offline Impact & Celebrity Endorsements"
       tagline="Running a business is a full-time job on its own. Welcome to Adclan Media Services Private Limited — real strategy, real execution, and measurable growth."
-      tags={["Digital Strategy", "Radio Jingles", "Newspaper & Outdoor", "Celebrity Endorsements"]}
+      tags={["Digital Strategy", "Radio Campaign", "Newspaper & Outdoor", "Celebrity Endorsements"]}
       factLine="Delhi NCR · April 2025 · Integrated Online + Offline Agency"
       featuredImage={{
         src: "/case-studies/artboard-3.webp",
@@ -50,7 +50,7 @@ export default function AdclanMarketingAgencyDelhiPage() {
         </p>
         <ul className="cs-ref-checklist">
           <li>Digital marketing strategy</li>
-          <li>Radio jingles</li>
+          <li>Radio campaign</li>
           <li>Newspaper advertising</li>
           <li>Outdoor marketing</li>
           <li>Celebrity endorsements</li>

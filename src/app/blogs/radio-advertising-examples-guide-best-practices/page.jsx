@@ -138,7 +138,7 @@ export default function BlogPage() {
           <li>12% lower cost per lead than digital</li>
           <li>14% higher conversion rate than TV-driven campaigns</li>
         </ul>
-        <p>Their secret? Consistent messaging across radio jingles and showroom staff training. The campaign used a distinctive 3-note audio logo that played: 1. At ad open 2. During dealer mentions 3. At call-to-action</p>
+        <p>Their secret? Consistent messaging across radio campaigns and showroom staff training. The campaign used a distinctive 3-note audio logo that played: 1. At ad open 2. During dealer mentions 3. At call-to-action</p>
 
         <h2 id="faq">FAQ</h2>
 

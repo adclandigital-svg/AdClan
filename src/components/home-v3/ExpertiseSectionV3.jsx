@@ -7,7 +7,7 @@ import { ArrowUpRight, ArrowRight, Play, CheckCircle2 } from "lucide-react";
 const CAPABILITIES = [
   {
     id: "01",
-    title: "Brand Strategy & Positioning",
+    title: "Branding",
     discipline: "BRAND ARCHITECTURE",
     desc: "We define distinctive market territory. Through ethnographic consumer research, competitive whitespace analysis, and brand architecture, we engineer positioning that cannot be commoditized.",
     tags: ["Brand Positioning", "Identity Systems", "Brand Books", "Verbal Tone & Voice", "Corporate Rebranding"],
@@ -16,7 +16,7 @@ const CAPABILITIES = [
   },
   {
     id: "02",
-    title: "Creative TVCs & Broadcast Films",
+    title: "Creatives",
     discipline: "COMMERCIAL ADVERTISING",
     desc: "Broadcast-quality commercials and digital films designed to capture culture. From high-concept scripting to international post-production, we engineer unignorable emotional resonance.",
     tags: ["Television Commercials", "Digital Ad Films", "Creative Copywriting", "Sound Design & Direction"],
@@ -25,7 +25,7 @@ const CAPABILITIES = [
   },
   {
     id: "03",
-    title: "Media Planning & Buying",
+    title: "Media Buying",
     discipline: "MASS REACH & AMPLIFICATION",
     desc: "Integrated media deployment across Radio Mirchi/Red FM, leading TV channels, print, high-impact outdoor transit, and digital networks for maximum cost-per-reach efficiency.",
     tags: ["Radio Networks", "Print Media", "Transit & OOH", "Cross-Platform Optimization", "Broadcast TV"],
@@ -61,20 +61,20 @@ const CAPABILITIES = [
   },
   {
     id: "07",
-    title: "Experiential Activations & BTL",
-    discipline: "REAL-WORLD ENGAGEMENT",
-    desc: "Large-scale on-ground consumer activations, mall roadshows, product launches, and corporate summits that forge tangible, visceral memories between humans and brands.",
-    tags: ["Grand Product Launches", "Mall Activations", "Corporate Summits", "Live Brand Activations"],
-    video: "/service/btl.mp4",
-    projectLink: "/services",
-  },
-  {
-    id: "08",
     title: "Modern Web & Digital Platforms",
     discipline: "DIGITAL ARCHITECTURE",
     desc: "High-performance digital flagships, web apps, and interactive brand experiences built with speed, editorial aesthetics, and conversion mechanics.",
     tags: ["Next.js Applications", "Editorial UI/UX", "Mobile First", "High Conversion Rate"],
     video: "/service/web.mp4",
+    projectLink: "/services",
+  },
+  {
+    id: "08",
+    title: "BTL Activities",
+    discipline: "REAL-WORLD ENGAGEMENT",
+    desc: "Large-scale on-ground consumer activations, mall roadshows, product launches, and corporate summits that forge tangible, visceral memories between humans and brands.",
+    tags: ["Grand Product Launches", "Mall Activations", "Corporate Summits", "Live Brand Activations"],
+    video: "/service/btl.mp4",
     projectLink: "/services",
   },
 ];
