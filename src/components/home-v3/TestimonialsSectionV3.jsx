@@ -33,15 +33,6 @@ const TESTIMONIALS = [
     impact: "32% Expansion",
   },
   {
-    id: "t-ace",
-    quote:
-      "Their integrated launch masterclass—blending celebrity PR, CGI walkthroughs, and precision digital media—helped us achieve complete inventory sell-out ahead of schedule.",
-    name: "Ajay Chaudhary",
-    role: "Founder, Chairman & MD, ACE Group",
-    initials: "AC",
-    impact: "100% Sold Out",
-  },
-  {
     id: "t-kidsmate",
     quote:
       "Onboarding Shweta Tiwari and executing a prime-time national TVC with AdClan gave Kidsmate instant household recall. Their end-to-end production and media buying were seamless.",

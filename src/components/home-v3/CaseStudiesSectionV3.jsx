@@ -1,7 +1,16 @@
 "use client";
 
-import { ArrowUpRight, Sparkles, TrendingUp } from "lucide-react";
+import {
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
+  Sparkles,
+  TrendingUp,
+} from "lucide-react";
 import Link from "next/link";
+import { useRef, useState } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
 import "./caseStudiesV3.css";
 
 // Curated Real Case Studies from AdClan Portfolio
@@ -127,6 +136,49 @@ function get15Words(text) {
 }
 
 export default function CaseStudiesSectionV3() {
+  const swiperRef = useRef(null);
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  const renderCaseStudyCard = (study) => (
+    <Link href={study.link} className="v3-cs-card w-100">
+      {/* Media Image Frame */}
+      <div className="v3-cs-media">
+        {/* biome-ignore lint/performance/noImgElement: static portfolio image asset */}
+        <img
+          src={study.image}
+          alt={study.title}
+          className="v3-cs-img"
+          loading="lazy"
+        />
+        <div className="v3-cs-media-shade" />
+
+        {/* Front Minimal Info: Client Badge (Top-Left) */}
+        <div className="v3-cs-client-badge">
+          <Sparkles size={10} />
+          <span>{study.client}</span>
+        </div>
+
+        {/* Front Minimal Info: Metric Pill (Top-Right) */}
+        <div className="v3-cs-metric-pill">
+          <TrendingUp size={12} />
+          <span>{study.metric}</span>
+        </div>
+
+        {/* On Hover Reveal Overlay (Title + 15 Words Description + Bottom Button) */}
+        <div className="v3-cs-hover-overlay">
+          <h3 className="v3-cs-hover-title">{study.title}</h3>
+          <p className="v3-cs-hover-desc">{get15Words(study.excerpt)}</p>
+          <div className="v3-cs-hover-btn">
+            <span>READ CASE STUDY</span>
+            <span className="v3-cs-hover-btn-arrow" aria-hidden="true">
+              <ArrowUpRight size={13} />
+            </span>
+          </div>
+        </div>
+      </div>
+    </Link>
+  );
+
   return (
     <section className="v3-cs-section" id="case-studies">
       <div className="container-fluid v3-section-container px-3 px-md-5 px-xl-5">
@@ -155,57 +207,78 @@ export default function CaseStudiesSectionV3() {
         </div>
 
         {/* =====================================================================
-            2. CASE STUDIES GRID
-            - Front: Only image with minimal info (Client badge & Metric pill)
-            - On Hover: Reveal overlay with Title, 15 words description & Button (like Our Craft)
+            2. CASE STUDIES DESKTOP/TABLET GRID (Unchanged)
             ===================================================================== */}
-        <div className="row g-4 v3-cs-grid">
+        <div className="row g-4 v3-cs-grid d-none d-md-flex">
           {CASE_STUDIES.map((study) => (
             <div key={study.id} className="col-12 col-md-6 col-lg-3">
-              <Link href={study.link} className="v3-cs-card w-100">
-                {/* Media Image Frame */}
-                <div className="v3-cs-media">
-                  {/* biome-ignore lint/performance/noImgElement: static portfolio image asset */}
-                  <img
-                    src={study.image}
-                    alt={study.title}
-                    className="v3-cs-img"
-                    loading="lazy"
-                  />
-                  <div className="v3-cs-media-shade" />
-
-                  {/* Front Minimal Info: Client Badge (Top-Left) */}
-                  <div className="v3-cs-client-badge">
-                    <Sparkles size={10} />
-                    <span>{study.client}</span>
-                  </div>
-
-                  {/* Front Minimal Info: Metric Pill (Top-Right) */}
-                  <div className="v3-cs-metric-pill">
-                    <TrendingUp size={12} />
-                    <span>{study.metric}</span>
-                  </div>
-
-                  {/* On Hover Reveal Overlay (Title + 15 Words Description + Bottom Button) */}
-                  <div className="v3-cs-hover-overlay">
-                    <h3 className="v3-cs-hover-title">{study.title}</h3>
-                    <p className="v3-cs-hover-desc">
-                      {get15Words(study.excerpt)}
-                    </p>
-                    <div className="v3-cs-hover-btn">
-                      <span>READ CASE STUDY</span>
-                      <span
-                        className="v3-cs-hover-btn-arrow"
-                        aria-hidden="true"
-                      >
-                        <ArrowUpRight size={13} />
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </Link>
+              {renderCaseStudyCard(study)}
             </div>
           ))}
+        </div>
+
+        {/* =====================================================================
+            3. CASE STUDIES MOBILE CAROUSEL (< 768px only)
+            ===================================================================== */}
+        <div className="d-md-none v3-cs-mobile-carousel">
+          <div className="v3-mobile-carousel-controls">
+            <button
+              type="button"
+              className="v3-mobile-carousel-btn"
+              onClick={() => swiperRef.current?.slidePrev()}
+              aria-label="Previous case study"
+            >
+              <ChevronLeft size={18} />
+            </button>
+            <span className="v3-mobile-carousel-counter">
+              {String(activeSlide + 1).padStart(2, "0")} /{" "}
+              {String(CASE_STUDIES.length).padStart(2, "0")}
+            </span>
+            <button
+              type="button"
+              className="v3-mobile-carousel-btn"
+              onClick={() => swiperRef.current?.slideNext()}
+              aria-label="Next case study"
+            >
+              <ChevronRight size={18} />
+            </button>
+          </div>
+
+          <Swiper
+            spaceBetween={16}
+            slidesPerView={1}
+            loop
+            onSwiper={(swiper) => {
+              swiperRef.current = swiper;
+            }}
+            onSlideChange={(swiper) => setActiveSlide(swiper.realIndex)}
+          >
+            {CASE_STUDIES.map((study) => (
+              <SwiperSlide key={study.id}>
+                {renderCaseStudyCard(study)}
+              </SwiperSlide>
+            ))}
+          </Swiper>
+
+          <div
+            className="v3-mobile-carousel-dots"
+            role="tablist"
+            aria-label="Case study slides"
+          >
+            {CASE_STUDIES.map((study, idx) => (
+              <button
+                key={study.id}
+                type="button"
+                role="tab"
+                className={`v3-mobile-carousel-dot ${
+                  activeSlide === idx ? "is-active" : ""
+                }`}
+                onClick={() => swiperRef.current?.slideToLoop(idx)}
+                aria-label={`Show case study ${idx + 1}`}
+                aria-selected={activeSlide === idx}
+              />
+            ))}
+          </div>
         </div>
 
         {/* =====================================================================

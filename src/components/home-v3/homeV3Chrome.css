@@ -686,3 +686,17 @@
     padding: 34px 24px !important;
   }
 }
+
+@media (max-width: 767.98px) {
+  .v3-footer .v3-footer-marquee-strip {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+  }
+
+  .v3-footer .v3-footer-contact-links,
+  .v3-footer .social-links,
+  .v3-footer .v3-footer-bottom-actions {
+    justify-content: center !important;
+  }
+}

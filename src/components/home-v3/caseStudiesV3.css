@@ -421,3 +421,69 @@
   }
 }
 
+/* Mobile Carousel Navigation (<= 767px) */
+.v3-cs-mobile-carousel .swiper {
+  padding-bottom: 4px;
+}
+
+.v3-mobile-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.v3-mobile-carousel-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+  color: #111111;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.v3-mobile-carousel-btn:hover,
+.v3-mobile-carousel-btn:active {
+  background: #1e498b;
+  color: #ffffff;
+  border-color: #1e498b;
+}
+
+.v3-mobile-carousel-counter {
+  font-size: 11.5px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  color: #1e498b;
+}
+
+.v3-mobile-carousel-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.v3-mobile-carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.16);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.v3-mobile-carousel-dot.is-active {
+  width: 24px;
+  background: #1e498b;
+}
+

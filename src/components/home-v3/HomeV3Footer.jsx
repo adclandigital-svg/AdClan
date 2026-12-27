@@ -325,7 +325,7 @@ export default function HomeV3Footer() {
             </div>
           </div>
 
-          <div className="col-12 col-md-2 d-flex justify-content-start justify-content-md-center">
+          <div className="col-12 col-md-2 d-flex justify-content-center social-links">
             <div className="v3-footer-social-row">
               <a
                 href="https://www.instagram.com/adclanmedia/?hl=en"

@@ -2361,6 +2361,68 @@ body.home-v3-active {
   padding-top: 10px;
 }
 
+/* Mobile Carousel Navigation for Journal / Stories Behind The Strategy */
+.v3-journal-mobile-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.v3-journal-mobile-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+  color: #111111;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.v3-journal-mobile-btn:hover,
+.v3-journal-mobile-btn:active {
+  background: #1e498b;
+  color: #ffffff;
+  border-color: #1e498b;
+}
+
+.v3-journal-mobile-counter {
+  font-size: 11.5px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  color: #1e498b;
+}
+
+.v3-journal-mobile-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.v3-journal-mobile-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.16);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.v3-journal-mobile-dot.is-active {
+  width: 24px;
+  background: #1e498b;
+}
+
 /* ==========================================================================
    6. REACH US SECTION (#reach-us) — SLEEK EDITORIAL BLACK SECTION
    ========================================================================== */
@@ -3538,6 +3600,18 @@ body.home-v3-active {
 
   .v3-desk-item {
     padding: 22px 20px;
+  }
+
+  .v3-footer .v3-footer-marquee-strip {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+  }
+
+  .v3-footer .v3-footer-contact-links,
+  .v3-footer .social-links,
+  .v3-footer .v3-footer-bottom-actions {
+    justify-content: center !important;
   }
 }
 
