@@ -3613,6 +3613,21 @@ body.home-v3-active {
   .v3-footer .v3-footer-bottom-actions {
     justify-content: center !important;
   }
+
+  .v3-section-eyebrow,
+  .v3-sub-eyebrow,
+  .v3-work-sub-eyebrow,
+  .v3-map-header-eyebrow,
+  .v3-footer-cta-eyebrow,
+  .v3-narrative-section .v3-section-eyebrow,
+  .v3-narrative-section .v3-sub-eyebrow,
+  .v3-work-section .v3-section-eyebrow,
+  .v3-work-section .v3-work-sub-eyebrow,
+  .v3-reach-section .v3-section-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+  }
 }
 
 /* ==========================================================================

@@ -1145,8 +1145,9 @@ body.home-v3-active::before {
   }
 
   .v3-eyebrow {
-    font-size: 10.5px;
-    letter-spacing: 0.18em;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
   }
 
   .v3-headline {
