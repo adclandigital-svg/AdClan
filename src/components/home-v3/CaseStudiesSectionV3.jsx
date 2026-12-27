@@ -198,7 +198,7 @@ export default function CaseStudiesSectionV3() {
             </h2>
           </div>
 
-          <div className="col-12 col-lg-4 text-lg-end">
+          <div className="col-12 col-lg-4 text-lg-end d-none d-md-block">
             <Link href="/case-studies" className="v3-cs-top-btn">
               <span>VIEW ALL CASE STUDIES</span>
               <ArrowUpRight size={15} />
@@ -278,6 +278,13 @@ export default function CaseStudiesSectionV3() {
                 aria-selected={activeSlide === idx}
               />
             ))}
+          </div>
+
+          <div className="text-center mt-4">
+            <Link href="/case-studies" className="v3-cs-top-btn">
+              <span>VIEW ALL CASE STUDIES</span>
+              <ArrowUpRight size={15} />
+            </Link>
           </div>
         </div>
 

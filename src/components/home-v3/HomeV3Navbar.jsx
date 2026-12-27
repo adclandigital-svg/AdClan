@@ -139,11 +139,10 @@ export default function HomeV3Navbar() {
           </Link>
           <Link
             href="/connect"
-            className="v3-lets-talk-btn"
-            style={{ fontSize: "16px", marginTop: "16px" }}
+            className="v3-nav-link"
+            style={{ fontSize: "16px" }}
             onClick={() => setMobileMenuOpen(false)}
           >
-            <span className="v3-dash-line" />
             REACH US
           </Link>
         </div>
